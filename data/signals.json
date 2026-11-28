@@ -1019,5 +1019,29 @@
   "severity": "low",
   "note": "Awarded \u00a365.9k contract by Dumfries and Galloway Council (under 0.1% of annual revenue per year)",
   "url": "https://www.find-tender.service.gov.uk/Notice/112637-2026"
+ },
+ {
+  "detected_at": "2026-11-28T15:33:55Z",
+  "stream": "contracts",
+  "source": "Find a Tender",
+  "ticker": "CHRT",
+  "company": "Cohort",
+  "sector": "Defence",
+  "ref": "112823-2026",
+  "title": "Space Technology Solutions",
+  "type": "contract_award",
+  "field": null,
+  "old": null,
+  "new": null,
+  "currency": "GBP",
+  "framework": false,
+  "buyer": "Crown Commercial Service",
+  "supplier": "MASS CONSULTANTS LIMITED",
+  "years": null,
+  "share_of_revenue": null,
+  "published": "2026-11-27",
+  "severity": "low",
+  "note": "Awarded a contract by Crown Commercial Service (53 lots) (value not stated)",
+  "url": "https://www.find-tender.service.gov.uk/Notice/112823-2026"
  }
 ]

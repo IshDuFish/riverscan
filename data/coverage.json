@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T17:41:18Z",
+ "updated": "2026-11-28T15:33:55Z",
  "trials": {
   "ClinicalTrials.gov": 170,
   "ISRCTN": 12,
@@ -79,7 +79,7 @@
   {
    "ticker": "POLB",
    "name": "Poolbeg Pharma",
-   "market_cap": 44774092
+   "market_cap": 48478256
   },
   {
    "ticker": "FUM",
@@ -189,7 +189,7 @@
   {
    "ticker": "PRTC",
    "name": "PureTech Health",
-   "market_cap": 292101824
+   "market_cap": 294215584
   },
   {
    "ticker": "NIOX",
@@ -284,7 +284,7 @@
   {
    "ticker": "SVNS",
    "name": "Solvonis Therapeutics",
-   "market_cap": 7109763
+   "market_cap": 6125763
   },
   {
    "ticker": "CLBX",
@@ -327,7 +327,7 @@
    "ticker": "COST",
    "name": "Costain",
    "sector": "Construction",
-   "market_cap": 617101568
+   "market_cap": 625794432
   },
   {
    "ticker": "GFRD",
@@ -375,7 +375,7 @@
    "ticker": "RST",
    "name": "Restore",
    "sector": "Services",
-   "market_cap": 387852928
+   "market_cap": 387696000
   },
   {
    "ticker": "MTEC",
@@ -435,7 +435,7 @@
    "ticker": "RCN",
    "name": "Redcentric",
    "sector": "Digital",
-   "market_cap": 101877024
+   "market_cap": 101821440
   },
   {
    "ticker": "IOM",
@@ -489,13 +489,13 @@
    "ticker": "SAG",
    "name": "Science Group",
    "sector": "Services",
-   "market_cap": 218994688
+   "market_cap": 218710240
   },
   {
    "ticker": "CNC",
    "name": "Concurrent Technologies",
    "sector": "Defence",
-   "market_cap": 282769312
+   "market_cap": 285569344
   },
   {
    "ticker": "CSC",
