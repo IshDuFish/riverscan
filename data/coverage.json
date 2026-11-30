@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:32:22Z",
+ "updated": "2026-11-30T19:16:48Z",
  "trials": {
   "ClinicalTrials.gov": 170,
   "ISRCTN": 12,
@@ -79,12 +79,12 @@
   {
    "ticker": "POLB",
    "name": "Poolbeg Pharma",
-   "market_cap": 44774092
+   "market_cap": 44421540
   },
   {
    "ticker": "FUM",
    "name": "Futura Medical",
-   "market_cap": 3038771
+   "market_cap": 2964655
   },
   {
    "ticker": "AREC",
@@ -94,32 +94,32 @@
   {
    "ticker": "IMM",
    "name": "ImmuPharma",
-   "market_cap": 15632160
+   "market_cap": 15694688
   },
   {
    "ticker": "STX",
    "name": "Shield Therapeutics",
-   "market_cap": 31151618
+   "market_cap": 33300002
   },
   {
    "ticker": "HVO",
    "name": "hVIVO",
-   "market_cap": 33043254
+   "market_cap": 31666450
   },
   {
    "ticker": "OXB",
    "name": "Oxford Biomedica",
-   "market_cap": 649923264
+   "market_cap": 668145408
   },
   {
    "ticker": "HEMO",
    "name": "Hemogenyx Pharmaceuticals",
-   "market_cap": 43104912
+   "market_cap": 46898144
   },
   {
    "ticker": "SAR",
    "name": "Sareum",
-   "market_cap": 22525118
+   "market_cap": 23344212
   },
   {
    "ticker": "BVXP",
@@ -129,7 +129,7 @@
   {
    "ticker": "AGY",
    "name": "Allergy Therapeutics",
-   "market_cap": 75990360
+   "market_cap": 72824088
   },
   {
    "ticker": "RENX",
@@ -164,12 +164,12 @@
   {
    "ticker": "DXRX",
    "name": "Diaceutics",
-   "market_cap": 140628896
+   "market_cap": 141478608
   },
   {
    "ticker": "GDR",
    "name": "genedrive",
-   "market_cap": 14450115
+   "market_cap": 14851506
   },
   {
    "ticker": "IXI",
@@ -179,27 +179,27 @@
   {
    "ticker": "KMK",
    "name": "Kromek",
-   "market_cap": 37352092
+   "market_cap": 35713844
   },
   {
    "ticker": "NCYT",
    "name": "Novacyt",
-   "market_cap": 23190790
+   "market_cap": 23915502
   },
   {
    "ticker": "PRTC",
    "name": "PureTech Health",
-   "market_cap": 292101824
+   "market_cap": 295022848
   },
   {
    "ticker": "NIOX",
    "name": "NIOX Group",
-   "market_cap": 239111152
+   "market_cap": 235868960
   },
   {
    "ticker": "TSTL",
    "name": "Tristel",
-   "market_cap": 185082944
+   "market_cap": 186044416
   },
   {
    "ticker": "PYC",
@@ -219,7 +219,7 @@
   {
    "ticker": "VRCI",
    "name": "Verici Dx",
-   "market_cap": 11992161
+   "market_cap": 11659045
   },
   {
    "ticker": "OBD",
@@ -229,12 +229,12 @@
   {
    "ticker": "CRTX",
    "name": "CRISM Therapeutics",
-   "market_cap": 5576024
+   "market_cap": 5376880
   },
   {
    "ticker": "NFX",
    "name": "Nuformix",
-   "market_cap": 1696337
+   "market_cap": 1761580
   },
   {
    "ticker": "CIZ",
@@ -259,7 +259,7 @@
   {
    "ticker": "SBTX",
    "name": "SkinBioTherapeutics",
-   "market_cap": 8293398
+   "market_cap": 8422982
   },
   {
    "ticker": "RUA",
@@ -269,12 +269,12 @@
   {
    "ticker": "PRM",
    "name": "Proteome Sciences",
-   "market_cap": 3489713
+   "market_cap": 3507249
   },
   {
    "ticker": "GENI",
    "name": "GENinCode",
-   "market_cap": 3576945
+   "market_cap": 3953466
   },
   {
    "ticker": "TCF",
@@ -299,17 +299,17 @@
   {
    "ticker": "SUN",
    "name": "Surgical Innovations Group",
-   "market_cap": 4897285
+   "market_cap": 5130489
   },
   {
    "ticker": "IDHC",
    "name": "Integrated Diagnostics Holdings",
-   "market_cap": 274967328
+   "market_cap": 279036608
   },
   {
    "ticker": "IBAI",
    "name": "Imaging Biometrics",
-   "market_cap": 1788646
+   "market_cap": 2960517
   },
   {
    "ticker": "FDBK",
@@ -327,85 +327,85 @@
    "ticker": "COST",
    "name": "Costain",
    "sector": "Construction",
-   "market_cap": 625794432
+   "market_cap": 624471424
   },
   {
    "ticker": "GFRD",
    "name": "Galliford Try",
    "sector": "Construction",
-   "market_cap": 659973376
+   "market_cap": 649170240
   },
   {
    "ticker": "RNWH",
    "name": "Renew Holdings",
    "sector": "Construction",
-   "market_cap": 767886144
+   "market_cap": 766302848
   },
   {
    "ticker": "SFR",
    "name": "Severfield",
    "sector": "Construction",
-   "market_cap": 128743064
+   "market_cap": 129038360
   },
   {
    "ticker": "BOOT",
    "name": "Henry Boot",
    "sector": "Construction",
-   "market_cap": 162862240
+   "market_cap": 156132400
   },
   {
    "ticker": "NTBR",
    "name": "Northern Bear",
    "sector": "Construction",
-   "market_cap": 18163564
+   "market_cap": 17544352
   },
   {
    "ticker": "CPI",
    "name": "Capita",
    "sector": "Services",
-   "market_cap": 63447888
+   "market_cap": 60455064
   },
   {
    "ticker": "MER",
    "name": "Mears Group",
    "sector": "Services",
-   "market_cap": 344182688
+   "market_cap": 337190304
   },
   {
    "ticker": "RST",
    "name": "Restore",
    "sector": "Services",
-   "market_cap": 387696000
+   "market_cap": 385067552
   },
   {
    "ticker": "MTEC",
    "name": "Made Tech",
    "sector": "Digital",
-   "market_cap": 71912160
+   "market_cap": 73081456
   },
   {
    "ticker": "TPX",
    "name": "TPXimpact",
    "sector": "Digital",
-   "market_cap": 98187560
+   "market_cap": 97252432
   },
   {
    "ticker": "NCC",
    "name": "NCC Group",
    "sector": "Digital",
-   "market_cap": 226778320
+   "market_cap": 230056304
   },
   {
    "ticker": "CHRT",
    "name": "Cohort",
    "sector": "Defence",
-   "market_cap": 604936000
+   "market_cap": 595700352
   },
   {
    "ticker": "AVON",
    "name": "Avon Technologies",
    "sector": "Defence",
-   "market_cap": 648800064
+   "market_cap": 664873984
   },
   {
    "ticker": "PEG",
@@ -417,13 +417,13 @@
    "ticker": "TRB",
    "name": "Tribal Group",
    "sector": "Digital",
-   "market_cap": 217595600
+   "market_cap": 216523696
   },
   {
    "ticker": "NET",
    "name": "Netcall",
    "sector": "Digital",
-   "market_cap": 227781984
+   "market_cap": 235374720
   },
   {
    "ticker": "MAI",
@@ -435,19 +435,19 @@
    "ticker": "RCN",
    "name": "Redcentric",
    "sector": "Digital",
-   "market_cap": 101821440
+   "market_cap": 101073504
   },
   {
    "ticker": "IOM",
    "name": "iomart",
    "sector": "Digital",
-   "market_cap": 11529181
+   "market_cap": 12267505
   },
   {
    "ticker": "TRCS",
    "name": "Tracsis",
    "sector": "Digital",
-   "market_cap": 104918016
+   "market_cap": 101341264
   },
   {
    "ticker": "EBQ",
@@ -459,25 +459,25 @@
    "ticker": "GATC",
    "name": "Gattaca",
    "sector": "Services",
-   "market_cap": 51000828
+   "market_cap": 51153980
   },
   {
    "ticker": "SDY",
    "name": "Speedy Hire",
    "sector": "Construction",
-   "market_cap": 54991816
+   "market_cap": 54345936
   },
   {
    "ticker": "HSP",
    "name": "Hargreaves Services",
    "sector": "Services",
-   "market_cap": 278959968
+   "market_cap": 273405472
   },
   {
    "ticker": "EAAS",
    "name": "eEnergy Group",
    "sector": "Services",
-   "market_cap": 8798289
+   "market_cap": 8641177
   },
   {
    "ticker": "GTC",
@@ -495,7 +495,7 @@
    "ticker": "CNC",
    "name": "Concurrent Technologies",
    "sector": "Defence",
-   "market_cap": 285569344
+   "market_cap": 283019616
   },
   {
    "ticker": "CSC",
@@ -513,14 +513,14 @@
    "ticker": "KMK",
    "name": "Kromek",
    "sector": "Defence",
-   "market_cap": 37352092
+   "market_cap": 35713844
   }
  ],
  "excluded": [
   {
    "ticker": "HCM",
    "name": "HUTCHMED",
-   "reason": "market value \u00a31.9bn, above the \u00a31bn limit"
+   "reason": "market value \u00a32.0bn, above the \u00a31bn limit"
   },
   {
    "ticker": "EVG",
@@ -535,7 +535,7 @@
   {
    "ticker": "MGNS",
    "name": "Morgan Sindall",
-   "reason": "market value \u00a32.1bn, above the \u00a31bn limit"
+   "reason": "market value \u00a32.0bn, above the \u00a31bn limit"
   },
   {
    "ticker": "BBY",
@@ -570,7 +570,7 @@
   {
    "ticker": "QQ.",
    "name": "QinetiQ",
-   "reason": "market value \u00a32.5bn, above the \u00a31bn limit"
+   "reason": "market value \u00a32.4bn, above the \u00a31bn limit"
   },
   {
    "ticker": "BAB",
@@ -580,7 +580,7 @@
   {
    "ticker": "BA.",
    "name": "BAE Systems",
-   "reason": "market value \u00a356.4bn, above the \u00a31bn limit"
+   "reason": "market value \u00a356.3bn, above the \u00a31bn limit"
   }
  ],
  "open_mismatches": 1

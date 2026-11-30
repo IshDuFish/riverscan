@@ -1043,5 +1043,29 @@
   "severity": "low",
   "note": "Awarded a contract by Crown Commercial Service (53 lots) (value not stated)",
   "url": "https://www.find-tender.service.gov.uk/Notice/112823-2026"
+ },
+ {
+  "detected_at": "2026-11-30T19:16:48Z",
+  "stream": "contracts",
+  "source": "Find a Tender",
+  "ticker": "CPI",
+  "company": "Capita",
+  "sector": "Services",
+  "ref": "113260-2026",
+  "title": "COV - Aged Debt Collection (Revs & Bens) 2026",
+  "type": "contract_award",
+  "field": null,
+  "old": null,
+  "new": 168433.42,
+  "currency": "GBP",
+  "framework": false,
+  "buyer": "Coventry City Council",
+  "supplier": "Capita Business Services Limited",
+  "years": 1.0,
+  "share_of_revenue": 0.0001,
+  "published": "2026-11-30",
+  "severity": "low",
+  "note": "Awarded \u00a3168.4k contract by Coventry City Council (under 0.1% of annual revenue)",
+  "url": "https://www.find-tender.service.gov.uk/Notice/113260-2026"
  }
 ]
