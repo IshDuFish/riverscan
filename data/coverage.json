@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:16:48Z",
+ "updated": "2026-11-30T20:32:18Z",
  "trials": {
   "ClinicalTrials.gov": 170,
   "ISRCTN": 12,
@@ -79,7 +79,7 @@
   {
    "ticker": "POLB",
    "name": "Poolbeg Pharma",
-   "market_cap": 44421540
+   "market_cap": 48096536
   },
   {
    "ticker": "FUM",
@@ -189,7 +189,7 @@
   {
    "ticker": "PRTC",
    "name": "PureTech Health",
-   "market_cap": 295022848
+   "market_cap": 297157728
   },
   {
    "ticker": "NIOX",
@@ -284,7 +284,7 @@
   {
    "ticker": "SVNS",
    "name": "Solvonis Therapeutics",
-   "market_cap": 7109763
+   "market_cap": 6125763
   },
   {
    "ticker": "CLBX",
