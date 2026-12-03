@@ -1364,5 +1364,29 @@
   "severity": "low",
   "note": "Awarded \u00a320.8k contract by MCA - Maritime and Coastguard Agency (under 0.1% of annual revenue)",
   "url": "https://www.contractsfinder.service.gov.uk/Notice/28f23f2e-f810-4c47-9a09-982cc1fdbe93"
+ },
+ {
+  "detected_at": "2026-12-03T09:29:12Z",
+  "stream": "contracts",
+  "source": "Contracts Finder",
+  "ticker": "RNWH",
+  "company": "Renew Holdings",
+  "sector": "Construction",
+  "ref": "3a48c235-3f78-43b2-9e4a-8d2f002cd211-923260",
+  "title": "Contract Award Notice - Pulborough Pumping Station",
+  "type": "contract_award",
+  "field": null,
+  "old": null,
+  "new": 152571.62,
+  "currency": "GBP",
+  "framework": false,
+  "buyer": "Department for Environment, Food & Rural Affairs",
+  "supplier": "Amalgamated Construction Ltd (AmcoGiffen)",
+  "years": 1.0,
+  "share_of_revenue": 0.0001,
+  "published": "2026-12-03",
+  "severity": "low",
+  "note": "Awarded \u00a3152.6k contract by Department for Environment, Food & Rural Affairs (under 0.1% of annual revenue)",
+  "url": "https://www.contractsfinder.service.gov.uk/Notice/3a48c235-3f78-43b2-9e4a-8d2f002cd211"
  }
 ]
