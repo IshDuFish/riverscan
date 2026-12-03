@@ -34,10 +34,10 @@
    "TRB",
    "TRCS"
   ],
-  "last_run": "2026-12-02T05:04:24",
+  "last_run": "2026-12-03T07:27:58",
   "last_scanned": {
-   "Contracts Finder": 124,
-   "Find a Tender": 379
+   "Contracts Finder": 269,
+   "Find a Tender": 715
   },
   "seen": {
    "ocds-b5fd17-0eab381a-8f1f-4c0b-8262-a7bee257cbb7|GFRD": "2026-11-26",
@@ -52,10 +52,13 @@
    "ocds-b5fd17-ae76c8fb-e9b3-44e1-a85f-9972355443b9|KIE": "2026-11-26",
    "ocds-b5fd17-b130934c-432b-4a7d-bd69-51bc139844ed|NET": "2026-11-26",
    "ocds-b5fd17-beb737f7-6513-4c58-b5d7-5b33a7a65cc6|RST": "2026-11-26",
+   "ocds-b5fd17-c4101132-e942-4831-ad7c-c2b99a45ac6f|MTEC": "2026-12-03",
    "ocds-b5fd17-f882469c-e248-4287-92dc-4f45ec5cf112|GFRD": "2026-12-02",
    "ocds-h6vhtk-02ba8e|CPI": "2026-12-02",
    "ocds-h6vhtk-02f48c|MTO": "2026-11-26",
    "ocds-h6vhtk-02f48c|SRP": "2026-11-26",
+   "ocds-h6vhtk-04e7a8|COST": "2026-12-03",
+   "ocds-h6vhtk-04e7a8|CPI": "2026-12-03",
    "ocds-h6vhtk-04ebac|MTO": "2026-11-26",
    "ocds-h6vhtk-05047c|BAB": "2026-11-26",
    "ocds-h6vhtk-050aa4|SRP": "2026-11-26",
@@ -91,7 +94,8 @@
    "ocds-h6vhtk-07c555|CPI": "2026-11-27",
    "ocds-h6vhtk-07c5d8|RST": "2026-11-27",
    "ocds-h6vhtk-07c610|GTC": "2026-11-27",
-   "ocds-h6vhtk-07c72c|CPI": "2026-11-30"
+   "ocds-h6vhtk-07c72c|CPI": "2026-11-30",
+   "ocds-h6vhtk-07c8be|CPI": "2026-12-03"
   }
  },
  "ctgov": {
@@ -2715,20 +2719,20 @@
     "xrefs": []
    },
    "NCT01678872": {
-    "completion": "2029-03",
+    "completion": "2026-06-26",
     "enrollment": 18,
     "has_results": false,
-    "last_update": "2026-01-14",
+    "last_update": "2026-12-02",
     "nct_id": "NCT01678872",
     "phase": "PHASE1",
-    "primary_completion": "2029-03",
+    "primary_completion": "2026-06-26",
     "sponsors": [
      "Oxford BioMedica"
     ],
-    "status": "ACTIVE_NOT_RECRUITING",
+    "status": "TERMINATED",
     "title": "A Follow-up Study to Evaluate the Safety of RetinoStat\u00ae in Patients With Age-Related Macular Degeneration",
     "url": "https://clinicaltrials.gov/study/NCT01678872",
-    "why_stopped": null,
+    "why_stopped": "FDA agreed to allow trial to be terminated after all participants had been followed for at least 11 years (12 years post intervention). No further development currently planned.",
     "xrefs": []
    },
    "NCT01856439": {
