@@ -1,13 +1,12 @@
 {
- "updated": "2026-11-28T00:42:32Z",
+ "updated": "2026-12-05T00:11:16Z",
  "public": false,
- "signals_tracked": 15,
- "with_5d_result": 4,
+ "signals_tracked": 19,
+ "with_5d_result": 12,
  "with_20d_result": 0,
  "no_price_data": [
   "BAB",
   "GFRD",
-  "GTC",
   "MGNS"
  ],
  "min_signals": 20,
