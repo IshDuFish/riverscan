@@ -34,10 +34,10 @@
    "TRB",
    "TRCS"
   ],
-  "last_run": "2026-12-09T22:49:00",
+  "last_run": "2026-12-10T22:50:40",
   "last_scanned": {
-   "Contracts Finder": 156,
-   "Find a Tender": 362
+   "Contracts Finder": 273,
+   "Find a Tender": 714
   },
   "seen": {
    "ocds-b5fd17-02ab3ede-3735-4f6d-a280-5b5eea766387|NCC": "2026-12-07",
@@ -56,9 +56,11 @@
    "ocds-b5fd17-bbb765b9-e665-4216-839e-041c7dff2ee2|TRB": "2026-12-07",
    "ocds-b5fd17-beb737f7-6513-4c58-b5d7-5b33a7a65cc6|RST": "2026-11-26",
    "ocds-b5fd17-c4101132-e942-4831-ad7c-c2b99a45ac6f|MTEC": "2026-12-03",
+   "ocds-b5fd17-e56c8938-e16a-427c-8bc0-cc3522af42ee|GFRD": "2026-12-10",
    "ocds-b5fd17-e770f3fc-c4d2-420f-a428-9e7e44a71134|RNWH": "2026-12-04",
    "ocds-b5fd17-f882469c-e248-4287-92dc-4f45ec5cf112|GFRD": "2026-12-02",
    "ocds-h6vhtk-02ba8e|CPI": "2026-12-02",
+   "ocds-h6vhtk-02ba8e|RST": "2026-12-10",
    "ocds-h6vhtk-02f48c|MTO": "2026-11-26",
    "ocds-h6vhtk-02f48c|SRP": "2026-11-26",
    "ocds-h6vhtk-04e7a8|COST": "2026-12-03",
@@ -1368,7 +1370,7 @@
     "completion": "2029-09",
     "enrollment": 250,
     "has_results": false,
-    "last_update": "2026-10-08",
+    "last_update": "2026-12-10",
     "nct_id": "NCT07326124",
     "phase": "PHASE3",
     "primary_completion": "2028-09",
