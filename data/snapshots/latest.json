@@ -34,10 +34,10 @@
    "TRB",
    "TRCS"
   ],
-  "last_run": "2026-12-11T00:47:00",
+  "last_run": "2026-12-11T23:36:16",
   "last_scanned": {
-   "Contracts Finder": 117,
-   "Find a Tender": 359
+   "Contracts Finder": 253,
+   "Find a Tender": 714
   },
   "seen": {
    "ocds-b5fd17-02ab3ede-3735-4f6d-a280-5b5eea766387|NCC": "2026-12-07",
@@ -47,6 +47,7 @@
    "ocds-b5fd17-3aabd189-c1d4-4587-bb8a-5d1d770ffc86|GFRD": "2026-11-26",
    "ocds-b5fd17-4cea68ba-1fed-4359-a975-f78e4ed9ed1b|KIE": "2026-11-26",
    "ocds-b5fd17-5ab68828-2a37-4c9c-ac9f-3b439e6a5dbb|MGNS": "2026-11-26",
+   "ocds-b5fd17-73951632-daf2-48a9-b53b-6eee794dd3a5|NET": "2026-12-11",
    "ocds-b5fd17-8a1f24e8-db05-495f-94b7-6901e9c732a3|NCC": "2026-11-26",
    "ocds-b5fd17-8ee5efc0-25c2-4355-a6eb-1a9aaee99778|COST": "2026-12-02",
    "ocds-b5fd17-a173be99-b4e5-4e89-90fe-916591c0644a|COST": "2026-11-30",
@@ -66,6 +67,7 @@
    "ocds-h6vhtk-04e7a8|COST": "2026-12-03",
    "ocds-h6vhtk-04e7a8|CPI": "2026-12-03",
    "ocds-h6vhtk-04e7a8|GFRD": "2026-12-08",
+   "ocds-h6vhtk-04e7a8|MAI": "2026-12-11",
    "ocds-h6vhtk-04ebac|MTO": "2026-11-26",
    "ocds-h6vhtk-05047c|BAB": "2026-11-26",
    "ocds-h6vhtk-050aa4|SRP": "2026-11-26",
@@ -73,6 +75,7 @@
    "ocds-h6vhtk-051a65|CPI": "2026-12-09",
    "ocds-h6vhtk-052024|GFRD": "2026-12-07",
    "ocds-h6vhtk-052588|CPI": "2026-11-26",
+   "ocds-h6vhtk-054901|CHRT": "2026-12-11",
    "ocds-h6vhtk-05813b|BAB": "2026-11-26",
    "ocds-h6vhtk-058d3d|MER": "2026-12-09",
    "ocds-h6vhtk-05a854|CPI": "2026-12-09",
@@ -113,7 +116,8 @@
    "ocds-h6vhtk-07c8be|CPI": "2026-12-03",
    "ocds-h6vhtk-07c9ba|TRCS": "2026-12-04",
    "ocds-h6vhtk-07ca74|RNWH": "2026-12-04",
-   "ocds-h6vhtk-07cecd|TRCS": "2026-12-09"
+   "ocds-h6vhtk-07cecd|TRCS": "2026-12-09",
+   "ocds-h6vhtk-07d103|RST": "2026-12-11"
   }
  },
  "ctgov": {
@@ -3370,12 +3374,12 @@
     "xrefs": []
    },
    "2023-508520-36-00": {
-    "end_date": null,
+    "end_date": "2026-11-26",
     "enrollment": "358",
     "halts": 0,
     "has_results": true,
     "id": "2023-508520-36-00",
-    "last_update": "2026-10-26",
+    "last_update": "2026-12-10",
     "member_states": 7,
     "phase": "Therapeutic confirmatory  (Phase III)",
     "safety_measures": 0,
@@ -3383,7 +3387,7 @@
     "sponsors": [
      "Allergy Therapeutics (UK) Limited"
     ],
-    "status": "Authorised",
+    "status": "Ended",
     "title": "A long-term, double-blind, randomised, placebo-controlled clinical trial to investigate the efficacy and safety of PQ Grass 27600 SU in children and adolescents with seasonal allergic rhinitis/rhinoconjunctivitis induced by grass pollen exposure",
     "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-508520-36-00",
     "xrefs": []
