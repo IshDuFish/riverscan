@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:51:36Z",
+ "updated": "2026-12-12T22:14:26Z",
  "trials": {
   "ClinicalTrials.gov": 170,
   "ISRCTN": 12,
@@ -139,7 +139,7 @@
   {
    "ticker": "AMS",
    "name": "Advanced Medical Solutions",
-   "market_cap": 619776640
+   "market_cap": 629015040
   },
   {
    "ticker": "CREO",
@@ -399,7 +399,7 @@
    "ticker": "CHRT",
    "name": "Cohort",
    "sector": "Defence",
-   "market_cap": 523243680
+   "market_cap": 522226656
   },
   {
    "ticker": "AVON",
@@ -435,7 +435,7 @@
    "ticker": "RCN",
    "name": "Redcentric",
    "sector": "Digital",
-   "market_cap": 104484048
+   "market_cap": 104462488
   },
   {
    "ticker": "IOM",
@@ -489,7 +489,7 @@
    "ticker": "SAG",
    "name": "Science Group",
    "sector": "Services",
-   "market_cap": 220278864
+   "market_cap": 219553920
   },
   {
    "ticker": "CNC",

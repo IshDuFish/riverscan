@@ -13,7 +13,7 @@
  },
  "AMS": {
   "as_of": "2026-12-12",
-  "market_cap": 619776640,
+  "market_cap": 629015040,
   "name": "ADVANCED MEDICAL SOLUTIONS GROU",
   "revenue": 233624992
  },
@@ -39,7 +39,7 @@
   "as_of": "2026-12-12",
   "market_cap": 678774144,
   "name": "AVON TECHNOLOGIES PLC ORD #1",
-  "revenue": 274022016
+  "revenue": 273806239
  },
  "BA.": {
   "as_of": "2026-12-12",
@@ -49,7 +49,7 @@
  },
  "BAB": {
   "as_of": "2026-12-12",
-  "market_cap": 5953103360,
+  "market_cap": 5952950784,
   "name": "BABCOCK INTERNATIONAL GROUP PLC",
   "revenue": 5336800256
  },
@@ -79,7 +79,7 @@
  },
  "CHRT": {
   "as_of": "2026-12-12",
-  "market_cap": 523243680,
+  "market_cap": 522226656,
   "name": "COHORT PLC ORD 10P",
   "revenue": 314502016
  },
@@ -231,7 +231,7 @@
   "as_of": "2026-12-12",
   "market_cap": 1955409408,
   "name": "HUTCHMED (CHINA) LIMITED ORD US",
-  "revenue": 425421298
+  "revenue": 425086302
  },
  "HEMO": {
   "as_of": "2026-12-12",
@@ -417,7 +417,7 @@
   "as_of": "2026-12-12",
   "market_cap": 305516992,
   "name": "PURETECH HEALTH PLC ORD 1P",
-  "revenue": 4931157
+  "revenue": 4927274
  },
  "PYC": {
   "as_of": "2026-12-12",
@@ -433,7 +433,7 @@
  },
  "RCN": {
   "as_of": "2026-12-12",
-  "market_cap": 104484048,
+  "market_cap": 104462488,
   "name": "REDCENTRIC PLC ORD GBP0.001",
   "revenue": 129075000
  },
@@ -441,7 +441,7 @@
   "as_of": "2026-12-12",
   "market_cap": 35199116,
   "name": "RENALYTIX PLC ORD 0.25P",
-  "revenue": 2324190
+  "revenue": 2322360
  },
  "RNWH": {
   "as_of": "2026-12-12",
@@ -463,7 +463,7 @@
  },
  "SAG": {
   "as_of": "2026-12-12",
-  "market_cap": 220278864,
+  "market_cap": 219553920,
   "name": "SCIENCE GROUP PLC ORD 1P",
   "revenue": 101699000
  },
@@ -507,7 +507,7 @@
   "as_of": "2026-12-12",
   "market_cap": 32226258,
   "name": "SHIELD THERAPEUTICS PLC ORD 1.5",
-  "revenue": 45418549
+  "revenue": 45382784
  },
  "SUN": {
   "as_of": "2026-12-12",
@@ -573,6 +573,6 @@
   "as_of": "2026-12-12",
   "market_cap": 11325929,
   "name": "VERICI DX PLC ORD GBP0.001",
-  "revenue": 2728599
+  "revenue": 2726451
  }
 }
