@@ -39,7 +39,7 @@
   "as_of": "2026-12-16",
   "market_cap": 697273216,
   "name": "AVON TECHNOLOGIES PLC ORD #1",
-  "revenue": 275769269
+  "revenue": 275786955
  },
  "BA.": {
   "as_of": "2026-12-16",
@@ -231,7 +231,7 @@
   "as_of": "2026-12-16",
   "market_cap": 1938028032,
   "name": "HUTCHMED (CHINA) LIMITED ORD US",
-  "revenue": 428133921
+  "revenue": 428161380
  },
  "HEMO": {
   "as_of": "2026-12-16",
@@ -417,7 +417,7 @@
   "as_of": "2026-12-16",
   "market_cap": 306497792,
   "name": "PURETECH HEALTH PLC ORD 1P",
-  "revenue": 4962599
+  "revenue": 4962918
  },
  "PYC": {
   "as_of": "2026-12-16",
@@ -441,7 +441,7 @@
   "as_of": "2026-12-16",
   "market_cap": 34528656,
   "name": "RENALYTIX PLC ORD 0.25P",
-  "revenue": 2339010
+  "revenue": 2339160
  },
  "RNWH": {
   "as_of": "2026-12-16",
@@ -507,7 +507,7 @@
   "as_of": "2026-12-16",
   "market_cap": 31152052,
   "name": "SHIELD THERAPEUTICS PLC ORD 1.5",
-  "revenue": 45708152
+  "revenue": 45711084
  },
  "SUN": {
   "as_of": "2026-12-16",
@@ -573,6 +573,6 @@
   "as_of": "2026-12-16",
   "market_cap": 11325929,
   "name": "VERICI DX PLC ORD GBP0.001",
-  "revenue": 2745998
+  "revenue": 2746174
  }
 }
