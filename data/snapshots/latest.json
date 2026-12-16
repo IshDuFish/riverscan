@@ -34,10 +34,10 @@
    "TRB",
    "TRCS"
   ],
-  "last_run": "2026-12-15T04:07:14",
+  "last_run": "2026-12-16T02:23:40",
   "last_scanned": {
-   "Contracts Finder": 95,
-   "Find a Tender": 327
+   "Contracts Finder": 190,
+   "Find a Tender": 672
   },
   "seen": {
    "ocds-b5fd17-02ab3ede-3735-4f6d-a280-5b5eea766387|NCC": "2026-12-07",
@@ -74,6 +74,7 @@
    "ocds-h6vhtk-0510f8|CHRT": "2026-11-28",
    "ocds-h6vhtk-051a65|CPI": "2026-12-09",
    "ocds-h6vhtk-052024|GFRD": "2026-12-07",
+   "ocds-h6vhtk-05210e|MER": "2026-12-16",
    "ocds-h6vhtk-052588|CPI": "2026-11-26",
    "ocds-h6vhtk-054901|CHRT": "2026-12-11",
    "ocds-h6vhtk-05813b|BAB": "2026-11-26",
@@ -119,7 +120,8 @@
    "ocds-h6vhtk-07ca74|RNWH": "2026-12-04",
    "ocds-h6vhtk-07cecd|TRCS": "2026-12-09",
    "ocds-h6vhtk-07d103|RST": "2026-12-11",
-   "ocds-h6vhtk-07d1ae|RST": "2026-12-15"
+   "ocds-h6vhtk-07d1ae|RST": "2026-12-15",
+   "ocds-h6vhtk-07d2ee|RNWH": "2026-12-16"
   }
  },
  "ctgov": {
