@@ -13,7 +13,7 @@
  },
  "AMS": {
   "as_of": "2026-12-16",
-  "market_cap": 629015040,
+  "market_cap": 619998016,
   "name": "ADVANCED MEDICAL SOLUTIONS GROU",
   "revenue": 233624992
  },
@@ -25,7 +25,7 @@
  },
  "AREC": {
   "as_of": "2026-12-16",
-  "market_cap": 32163512,
+  "market_cap": 33069524,
   "name": "ARECOR THERAPEUTICS PLC ORD GBP",
   "revenue": 890000
  },
@@ -37,31 +37,31 @@
  },
  "AVON": {
   "as_of": "2026-12-16",
-  "market_cap": 697273216,
+  "market_cap": 690158208,
   "name": "AVON TECHNOLOGIES PLC ORD #1",
-  "revenue": 275786955
+  "revenue": 277403366
  },
  "BA.": {
   "as_of": "2026-12-16",
-  "market_cap": 62387650560,
+  "market_cap": 59379253248,
   "name": "BAE SYSTEMS PLC ORD 2.5P",
   "revenue": 29379999744
  },
  "BAB": {
   "as_of": "2026-12-16",
-  "market_cap": 5955341312,
+  "market_cap": 5802120192,
   "name": "BABCOCK INTERNATIONAL GROUP PLC",
   "revenue": 5336800256
  },
  "BBY": {
   "as_of": "2026-12-16",
-  "market_cap": 4381424640,
+  "market_cap": 4404606976,
   "name": "BALFOUR BEATTY PLC ORD 50P",
   "revenue": 9946999808
  },
  "BOOT": {
   "as_of": "2026-12-16",
-  "market_cap": 149402560,
+  "market_cap": 154786432,
   "name": "BOOT (HENRY) PLC ORD 10P",
   "revenue": 232900992
  },
@@ -73,13 +73,13 @@
  },
  "CHG": {
   "as_of": "2026-12-16",
-  "market_cap": 1717341696,
+  "market_cap": 1626095232,
   "name": "CHEMRING GROUP PLC ORD 1P",
   "revenue": 527700000
  },
  "CHRT": {
   "as_of": "2026-12-16",
-  "market_cap": 535166784,
+  "market_cap": 519453792,
   "name": "COHORT PLC ORD 10P",
   "revenue": 314502016
  },
@@ -91,19 +91,19 @@
  },
  "CLBX": {
   "as_of": "2026-12-16",
-  "market_cap": 4829711,
+  "market_cap": 3977409,
   "name": "CELLBXHEALTH PLC ORD 0.05P",
   "revenue": 1152000
  },
  "CNC": {
   "as_of": "2026-12-16",
-  "market_cap": 266191424,
+  "market_cap": 259052176,
   "name": "CONCURRENT TECHNOLOGIES PLC ORD",
   "revenue": 47971400
  },
  "CNSL": {
   "as_of": "2026-12-16",
-  "market_cap": 3450284,
+  "market_cap": 3093358,
   "name": "CAMBRIDGE NUTRITIONAL SCIENCES ",
   "revenue": 5471000
  },
@@ -115,19 +115,19 @@
  },
  "COST": {
   "as_of": "2026-12-16",
-  "market_cap": 681361792,
+  "market_cap": 682684800,
   "name": "COSTAIN GROUP PLC ORD 1P",
   "revenue": 1063400000
  },
  "CPI": {
   "as_of": "2026-12-16",
-  "market_cap": 59856500,
+  "market_cap": 55606692,
   "name": "CAPITA PLC ORD 31P",
   "revenue": 2300100096
  },
  "CREO": {
   "as_of": "2026-12-16",
-  "market_cap": 44375028,
+  "market_cap": 44464856,
   "name": "CREO MEDICAL GROUP PLC ORD GBP0",
   "revenue": 7000000
  },
@@ -139,7 +139,7 @@
  },
  "CSC": {
   "as_of": "2026-12-16",
-  "market_cap": 12180156,
+  "market_cap": 11986821,
   "name": "CHESTERFIELD SPECIAL CYLINDERS ",
   "revenue": 17563000
  },
@@ -151,13 +151,13 @@
  },
  "EAAS": {
   "as_of": "2026-12-16",
-  "market_cap": 2906577,
+  "market_cap": 2749465,
   "name": "EENERGY GROUP PLC ORD 0.3P",
   "revenue": 30764000
  },
  "EBQ": {
   "as_of": "2026-12-16",
-  "market_cap": 12366789,
+  "market_cap": 12853124,
   "name": "EBIQUITY PLC ORD 0.01P",
   "revenue": 71520000
  },
@@ -169,7 +169,7 @@
  },
  "FAB": {
   "as_of": "2026-12-16",
-  "market_cap": 4005020,
+  "market_cap": 3441814,
   "name": "FUSION ANTIBODIES PLC ORD 4P",
   "revenue": 2110000
  },
@@ -187,37 +187,37 @@
  },
  "FUM": {
   "as_of": "2026-12-16",
-  "market_cap": 2668190,
+  "market_cap": 3098065,
   "name": "FUTURA MEDICAL PLC ORD 0.2P",
   "revenue": 2317030
  },
  "GATC": {
   "as_of": "2026-12-16",
-  "market_cap": 50081888,
+  "market_cap": 50153520,
   "name": "GATTACA PLC ORD 1P",
   "revenue": 443271008
  },
  "GDR": {
   "as_of": "2026-12-16",
-  "market_cap": 16151745,
+  "market_cap": 15726700,
   "name": "GENEDRIVE PLC ORD 0.015P",
   "revenue": 1361000
  },
  "GENF": {
   "as_of": "2026-12-16",
-  "market_cap": 7431685,
+  "market_cap": 7580318,
   "name": "GENFLOW BIOSCIENCES PLC ORD GBP",
   "revenue": 585607
  },
  "GENI": {
   "as_of": "2026-12-16",
-  "market_cap": 3539293,
+  "market_cap": 3576945,
   "name": "GENINCODE PLC ORD 1P",
   "revenue": 2599000
  },
  "GFRD": {
   "as_of": "2026-12-16",
-  "market_cap": 678692224,
+  "market_cap": 693685120,
   "name": "GALLIFORD TRY HOLDINGS PLC ORD ",
   "revenue": 1931100032
  },
@@ -229,13 +229,13 @@
  },
  "HCM": {
   "as_of": "2026-12-16",
-  "market_cap": 1938028032,
+  "market_cap": 1851120896,
   "name": "HUTCHMED (CHINA) LIMITED ORD US",
-  "revenue": 428161380
+  "revenue": 430670871
  },
  "HEMO": {
   "as_of": "2026-12-16",
-  "market_cap": 40966908,
+  "market_cap": 35897772,
   "name": "HEMOGENYX PHARMACEUTICALS PLC O",
   "revenue": null
  },
@@ -247,19 +247,19 @@
  },
  "HVO": {
   "as_of": "2026-12-16",
-  "market_cap": 32010652,
+  "market_cap": 31666450,
   "name": "HVIVO PLC ORD 0.1P",
   "revenue": 42093000
  },
  "IBAI": {
   "as_of": "2026-12-16",
-  "market_cap": 2713807,
+  "market_cap": 2590452,
   "name": "IMAGING BIOMETRICS LIMITED ORD ",
   "revenue": 810416
  },
  "IDHC": {
   "as_of": "2026-12-16",
-  "market_cap": 298220384,
+  "market_cap": 302289664,
   "name": "INTEGRATED DIAGNOSTICS HOLDINGS",
   "revenue": null
  },
@@ -271,13 +271,13 @@
  },
  "IMM": {
   "as_of": "2026-12-16",
-  "market_cap": 15006874,
+  "market_cap": 9516859,
   "name": "IMMUPHARMA PLC ORD 1P",
   "revenue": null
  },
  "IOM": {
   "as_of": "2026-12-16",
-  "market_cap": 16244792,
+  "market_cap": 15449592,
   "name": "IOMART GROUP PLC ORD 1P",
   "revenue": 146094000
  },
@@ -289,25 +289,25 @@
  },
  "KIE": {
   "as_of": "2026-12-16",
-  "market_cap": 1353657216,
+  "market_cap": 1373116032,
   "name": "KIER GROUP PLC ORD 1P",
   "revenue": 4352500224
  },
  "KLR": {
   "as_of": "2026-12-16",
-  "market_cap": 1871150080,
+  "market_cap": 1872470528,
   "name": "KELLER GROUP PLC ORD 10P",
   "revenue": 3237600000
  },
  "KMK": {
   "as_of": "2026-12-16",
-  "market_cap": 45215692,
+  "market_cap": 42266840,
   "name": "KROMEK GROUP PLC ORD 1P",
   "revenue": 27115000
  },
  "KNOS": {
   "as_of": "2026-12-16",
-  "market_cap": 1298487168,
+  "market_cap": 1277655808,
   "name": "KAINOS GROUP PLC ORD 0.5P",
   "revenue": 503764992
  },
@@ -319,43 +319,43 @@
  },
  "MER": {
   "as_of": "2026-12-16",
-  "market_cap": 336031456,
+  "market_cap": 335643008,
   "name": "MEARS GROUP PLC ORD 1P",
   "revenue": 1136035968
  },
  "MGNS": {
   "as_of": "2026-12-16",
-  "market_cap": 2014284800,
+  "market_cap": 2053984384,
   "name": "MORGAN SINDALL GROUP PLC ORD 5P",
   "revenue": 5211100160
  },
  "MTEC": {
   "as_of": "2026-12-16",
-  "market_cap": 73081456,
+  "market_cap": 72350640,
   "name": "MADE TECH GROUP PLC ORD GBP0.00",
   "revenue": 58884000
  },
  "MTO": {
   "as_of": "2026-12-16",
-  "market_cap": 2696869888,
+  "market_cap": 2694335744,
   "name": "MITIE GROUP PLC ORD 2.5P",
   "revenue": 5837899776
  },
  "NCC": {
   "as_of": "2026-12-16",
-  "market_cap": 231123776,
+  "market_cap": 241915552,
   "name": "NCC GROUP PLC ORD 1P",
   "revenue": 235700000
  },
  "NCYT": {
   "as_of": "2026-12-16",
-  "market_cap": 25075038,
+  "market_cap": 25437396,
   "name": "NOVACYT S.A. EUR1/15TH (CDI)",
   "revenue": 21793000
  },
  "NET": {
   "as_of": "2026-12-16",
-  "market_cap": 231360672,
+  "market_cap": 221077968,
   "name": "NETCALL PLC ORD 5P",
   "revenue": 57670000
  },
@@ -367,13 +367,13 @@
  },
  "NIOX": {
   "as_of": "2026-12-16",
-  "market_cap": 247216592,
+  "market_cap": 246406064,
   "name": "NIOX GROUP PLC ORD 0.08P",
   "revenue": 47500000
  },
  "NTBR": {
   "as_of": "2026-12-16",
-  "market_cap": 18025960,
+  "market_cap": 17888358,
   "name": "NORTHERN BEAR PLC ORD 1P",
   "revenue": 75615000
  },
@@ -391,7 +391,7 @@
  },
  "OXB": {
   "as_of": "2026-12-16",
-  "market_cap": 544391424,
+  "market_cap": 523733728,
   "name": "OXFORD BIOMEDICA PLC ORD 50P",
   "revenue": 175363008
  },
@@ -403,37 +403,37 @@
  },
  "POLB": {
   "as_of": "2026-12-16",
-  "market_cap": 35118104,
+  "market_cap": 34736392,
   "name": "POOLBEG PHARMA PLC ORD 0.02P",
   "revenue": null
  },
  "PRM": {
   "as_of": "2026-12-16",
-  "market_cap": 3156524,
+  "market_cap": 2972394,
   "name": "PROTEOME SCIENCES PLC ORD 1P",
   "revenue": 3770000
  },
  "PRTC": {
   "as_of": "2026-12-16",
-  "market_cap": 306497792,
+  "market_cap": 305516992,
   "name": "PURETECH HEALTH PLC ORD 1P",
-  "revenue": 4962918
+  "revenue": 4992006
  },
  "PYC": {
   "as_of": "2026-12-16",
-  "market_cap": 1962276,
+  "market_cap": 1915555,
   "name": "PHYSIOMICS PLC ORD 0.4P",
   "revenue": 1055169
  },
  "QQ.": {
   "as_of": "2026-12-16",
-  "market_cap": 2768392448,
+  "market_cap": 2644656640,
   "name": "QINETIQ GROUP PLC ORD 1P",
   "revenue": 1945400064
  },
  "RCN": {
   "as_of": "2026-12-16",
-  "market_cap": 101400504,
+  "market_cap": 103127064,
   "name": "REDCENTRIC PLC ORD GBP0.001",
   "revenue": 129075000
  },
@@ -441,11 +441,11 @@
   "as_of": "2026-12-16",
   "market_cap": 34528656,
   "name": "RENALYTIX PLC ORD 0.25P",
-  "revenue": 2339160
+  "revenue": 2352870
  },
  "RNWH": {
   "as_of": "2026-12-16",
-  "market_cap": 746614976,
+  "market_cap": 752157184,
   "name": "RENEW HOLDINGS PLC ORD 10P",
   "revenue": 1147003008
  },
@@ -469,7 +469,7 @@
  },
  "SAR": {
   "as_of": "2026-12-16",
-  "market_cap": 22934666,
+  "market_cap": 22115572,
   "name": "SAREUM HOLDINGS PLC ORD GBP 0.0",
   "revenue": null
  },
@@ -487,19 +487,19 @@
  },
  "SDY": {
   "as_of": "2026-12-16",
-  "market_cap": 42674016,
+  "market_cap": 44750048,
   "name": "SPEEDY HIRE PLC ORD 5P",
   "revenue": 422500000
  },
  "SFR": {
   "as_of": "2026-12-16",
-  "market_cap": 149708112,
+  "market_cap": 149117536,
   "name": "SEVERFIELD PLC ORD 2.5P",
   "revenue": 494100000
  },
  "SRP": {
   "as_of": "2026-12-16",
-  "market_cap": 2746035968,
+  "market_cap": 2702448384,
   "name": "SERCO GROUP PLC ORD 2P",
   "revenue": 4965799936
  },
@@ -507,7 +507,7 @@
   "as_of": "2026-12-16",
   "market_cap": 31152052,
   "name": "SHIELD THERAPEUTICS PLC ORD 1.5",
-  "revenue": 45711084
+  "revenue": 45979000
  },
  "SUN": {
   "as_of": "2026-12-16",
@@ -535,7 +535,7 @@
  },
  "THRU": {
   "as_of": "2026-12-16",
-  "market_cap": 5382708,
+  "market_cap": 5831267,
   "name": "THRUVISION GROUP PLC ORD 1P",
   "revenue": 5943000
  },
@@ -559,20 +559,20 @@
  },
  "TSTL": {
   "as_of": "2026-12-16",
-  "market_cap": 183640736,
+  "market_cap": 180275584,
   "name": "TRISTEL PLC ORD 1P",
   "revenue": 51117000
  },
  "VAL": {
   "as_of": "2026-12-16",
-  "market_cap": 1650376,
+  "market_cap": 1584361,
   "name": "VALIRX PLC ORD 0.1P",
   "revenue": 32672
  },
  "VRCI": {
   "as_of": "2026-12-16",
-  "market_cap": 11325929,
+  "market_cap": 9660351,
   "name": "VERICI DX PLC ORD GBP0.001",
-  "revenue": 2746174
+  "revenue": 2762269
  }
 }
