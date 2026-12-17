@@ -34,16 +34,17 @@
    "TRB",
    "TRCS"
   ],
-  "last_run": "2026-12-17T13:10:34",
+  "last_run": "2026-12-17T14:41:19",
   "last_scanned": {
-   "Contracts Finder": 171,
-   "Find a Tender": 583
+   "Contracts Finder": 126,
+   "Find a Tender": 429
   },
   "seen": {
    "ocds-b5fd17-02ab3ede-3735-4f6d-a280-5b5eea766387|NCC": "2026-12-07",
    "ocds-b5fd17-0eab381a-8f1f-4c0b-8262-a7bee257cbb7|GFRD": "2026-11-26",
    "ocds-b5fd17-265359c8-f0ba-463e-ba05-3329041e4b97|RNWH": "2026-12-03",
    "ocds-b5fd17-30a2d433-97b3-4b0b-8d4b-6da1fcd6aeb3|GFRD": "2026-12-16",
+   "ocds-b5fd17-36f667ec-1e35-4b72-9a81-8aee9f31274b|RNWH": "2026-12-17",
    "ocds-b5fd17-3892ff3f-b10b-41fc-8171-50be8443178f|COST": "2026-11-30",
    "ocds-b5fd17-3aabd189-c1d4-4587-bb8a-5d1d770ffc86|GFRD": "2026-11-26",
    "ocds-b5fd17-4cea68ba-1fed-4359-a975-f78e4ed9ed1b|KIE": "2026-11-26",

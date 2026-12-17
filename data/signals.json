@@ -2159,5 +2159,29 @@
   "severity": "low",
   "note": "Awarded \u00a3180k contract by Hull City Council (under 0.1% of annual revenue)",
   "url": "https://www.find-tender.service.gov.uk/Notice/119709-2026"
+ },
+ {
+  "detected_at": "2026-12-17T14:39:25Z",
+  "stream": "contracts",
+  "source": "Contracts Finder",
+  "ticker": "RNWH",
+  "company": "Renew Holdings",
+  "sector": "Construction",
+  "ref": "bdd5be62-3fd9-4111-9a0b-20f7f84adfd8-924944",
+  "title": "AOMR Lot 2 - MIDS- EV Chargers",
+  "type": "contract_award",
+  "field": null,
+  "old": null,
+  "new": 156097.29,
+  "currency": "GBP",
+  "framework": false,
+  "buyer": "Environment Agency",
+  "supplier": "Amalgamated Construction Ltd (AmcoGiffen)",
+  "years": 1.0,
+  "share_of_revenue": 0.0001,
+  "published": "2026-12-17",
+  "severity": "low",
+  "note": "Awarded \u00a3156.1k contract by Environment Agency (under 0.1% of annual revenue)",
+  "url": "https://www.contractsfinder.service.gov.uk/Notice/bdd5be62-3fd9-4111-9a0b-20f7f84adfd8"
  }
 ]
