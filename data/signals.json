@@ -2231,5 +2231,43 @@
   "severity": "low",
   "note": "Named on a framework by AFFINITY WATER LIMITED (value not stated)",
   "url": "https://www.find-tender.service.gov.uk/Notice/120032-2026"
+ },
+ {
+  "detected_at": "2026-12-18T14:27:11Z",
+  "stream": "trials",
+  "source": "ClinicalTrials.gov",
+  "ticker": "CREO",
+  "company": "Creo Medical",
+  "ref": "NCT06869122",
+  "title": "Bronchoscopic Microwave Ablation of Lung Tissue in Surgical Candidates - UK",
+  "type": "change",
+  "field": "primary_completion",
+  "old": "2026-11",
+  "new": "2027-04",
+  "severity": "medium",
+  "note": "Primary completion date changed",
+  "url": "https://clinicaltrials.gov/study/NCT06869122",
+  "published": "2026-12-18",
+  "nct_id": "NCT06869122",
+  "trial": "Bronchoscopic Microwave Ablation of Lung Tissue in Surgical Candidates - UK"
+ },
+ {
+  "detected_at": "2026-12-18T14:27:11Z",
+  "stream": "trials",
+  "source": "ClinicalTrials.gov",
+  "ticker": "CREO",
+  "company": "Creo Medical",
+  "ref": "NCT06869122",
+  "title": "Bronchoscopic Microwave Ablation of Lung Tissue in Surgical Candidates - UK",
+  "type": "change",
+  "field": "completion",
+  "old": "2026-12",
+  "new": "2027-05",
+  "severity": "medium",
+  "note": "Completion date changed",
+  "url": "https://clinicaltrials.gov/study/NCT06869122",
+  "published": "2026-12-18",
+  "nct_id": "NCT06869122",
+  "trial": "Bronchoscopic Microwave Ablation of Lung Tissue in Surgical Candidates - UK"
  }
 ]
