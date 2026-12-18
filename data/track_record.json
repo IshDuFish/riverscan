@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T08:57:11Z",
+ "updated": "2026-12-18T21:18:46Z",
  "public": false,
- "signals_tracked": 23,
- "with_5d_result": 16,
- "with_20d_result": 0,
+ "signals_tracked": 28,
+ "with_5d_result": 20,
+ "with_20d_result": 5,
  "no_price_data": [
   "BAB",
   "GFRD",
