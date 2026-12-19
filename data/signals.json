@@ -2269,5 +2269,22 @@
   "published": "2026-12-18",
   "nct_id": "NCT06869122",
   "trial": "Bronchoscopic Microwave Ablation of Lung Tissue in Surgical Candidates - UK"
+ },
+ {
+  "detected_at": "2026-12-19T12:12:36Z",
+  "stream": "trials",
+  "source": "EU CTIS",
+  "ticker": "SCLP",
+  "company": "Scancell",
+  "ref": "2026-528114-35-00",
+  "title": "A Phase 3 Multicenter, Randomized, Double-Blind, Placebo-Controlled, Adaptive Study of iSCIB1+ in Combination with Ipilimumab and Nivolumab as First-Line Treatment for Advanced Unresectable Melanoma.",
+  "type": "new_trial",
+  "field": null,
+  "old": null,
+  "new": "Authorised",
+  "severity": "medium",
+  "note": "New Therapeutic confirmatory (Phase III) trial registered",
+  "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-528114-35-00",
+  "published": "2026-12-18"
  }
 ]

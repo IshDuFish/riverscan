@@ -34,10 +34,10 @@
    "TRB",
    "TRCS"
   ],
-  "last_run": "2026-12-18T14:29:10",
+  "last_run": "2026-12-19T12:14:21",
   "last_scanned": {
-   "Contracts Finder": 164,
-   "Find a Tender": 453
+   "Contracts Finder": 203,
+   "Find a Tender": 523
   },
   "seen": {
    "ocds-b5fd17-02ab3ede-3735-4f6d-a280-5b5eea766387|NCC": "2026-12-07",
@@ -3490,7 +3490,27 @@
   "RUA": {},
   "SAR": {},
   "SBTX": {},
-  "SCLP": {},
+  "SCLP": {
+   "2026-528114-35-00": {
+    "end_date": null,
+    "enrollment": "25",
+    "halts": 0,
+    "has_results": true,
+    "id": "2026-528114-35-00",
+    "last_update": "2026-12-18",
+    "member_states": 1,
+    "phase": "Therapeutic confirmatory  (Phase III)",
+    "safety_measures": 0,
+    "serious_breaches": 0,
+    "sponsors": [
+     "Scancell Limited"
+    ],
+    "status": "Authorised",
+    "title": "A Phase 3 Multicenter, Randomized, Double-Blind, Placebo-Controlled, Adaptive Study of iSCIB1+ in Combination with Ipilimumab and Nivolumab as First-Line Treatment for Advanced Unresectable Melanoma.",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-528114-35-00",
+    "xrefs": []
+   }
+  },
   "STX": {},
   "SUN": {},
   "SVNS": {},
