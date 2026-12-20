@@ -1,59 +1,526 @@
 {
- "updated": "2026-12-19T13:38:08Z",
+ "updated": "2026-12-20T12:20:48Z",
  "trials": {
-  "ClinicalTrials.gov": 0,
-  "ISRCTN": 0,
-  "EU CTIS": 0
+  "ClinicalTrials.gov": 170,
+  "ISRCTN": 12,
+  "EU CTIS": 5
  },
  "max_market_cap": 1000000000,
- "trial_companies": [],
- "trial_detail": [],
- "contract_companies": [],
- "excluded": [
-  {
-   "ticker": "HCM",
-   "name": "HUTCHMED",
-   "reason": "no market data (may no longer be listed)"
-  },
+ "trial_companies": [
+  "SCLP",
+  "FARN",
+  "AVCT",
+  "POLB",
+  "FUM",
+  "AREC",
+  "IMM",
+  "STX",
+  "HVO",
+  "OXB",
+  "HEMO",
+  "SAR",
+  "BVXP",
+  "AGY",
+  "RENX",
+  "AMS",
+  "CREO",
+  "IHC",
+  "COG",
+  "ABDX",
+  "DXRX",
+  "GDR",
+  "IXI",
+  "KMK",
+  "NCYT",
+  "PRTC",
+  "NIOX",
+  "TSTL",
+  "PYC",
+  "VAL",
+  "OPTI",
+  "VRCI",
+  "OBD",
+  "CRTX",
+  "NFX",
+  "CIZ",
+  "GENF",
+  "FAB",
+  "APTA",
+  "SBTX",
+  "RUA",
+  "PRM",
+  "GENI",
+  "TCF",
+  "SVNS",
+  "CLBX",
+  "THAT",
+  "SUN",
+  "IDHC",
+  "IBAI",
+  "FDBK",
+  "CNSL"
+ ],
+ "trial_detail": [
   {
    "ticker": "SCLP",
    "name": "Scancell",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 109890696
   },
   {
    "ticker": "FARN",
    "name": "Faron Pharmaceuticals",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 52749144
   },
   {
    "ticker": "AVCT",
    "name": "Avacta",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 222317648
   },
   {
    "ticker": "POLB",
    "name": "Poolbeg Pharma",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 32082224
   },
   {
    "ticker": "FUM",
    "name": "Futura Medical",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 3542763
   },
   {
    "ticker": "AREC",
    "name": "Arecor Therapeutics",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 33069524
   },
   {
    "ticker": "IMM",
    "name": "ImmuPharma",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 10010835
   },
   {
    "ticker": "STX",
    "name": "Shield Therapeutics",
-   "reason": "no market data (may no longer be listed)"
+   "market_cap": 29540738
+  },
+  {
+   "ticker": "HVO",
+   "name": "hVIVO",
+   "market_cap": 31666450
+  },
+  {
+   "ticker": "OXB",
+   "name": "Oxford Biomedica",
+   "market_cap": 542568704
+  },
+  {
+   "ticker": "HEMO",
+   "name": "Hemogenyx Pharmaceuticals",
+   "market_cap": 41587620
+  },
+  {
+   "ticker": "SAR",
+   "name": "Sareum",
+   "market_cap": 22115572
+  },
+  {
+   "ticker": "BVXP",
+   "name": "Bioventix",
+   "market_cap": 96659904
+  },
+  {
+   "ticker": "AGY",
+   "name": "Allergy Therapeutics",
+   "market_cap": 58575896
+  },
+  {
+   "ticker": "RENX",
+   "name": "Renalytix",
+   "market_cap": 36204804
+  },
+  {
+   "ticker": "AMS",
+   "name": "Advanced Medical Solutions",
+   "market_cap": 621089536
+  },
+  {
+   "ticker": "CREO",
+   "name": "Creo Medical",
+   "market_cap": 45587708
+  },
+  {
+   "ticker": "IHC",
+   "name": "Inspiration Healthcare",
+   "market_cap": 13001189
+  },
+  {
+   "ticker": "COG",
+   "name": "Cambridge Cognition",
+   "market_cap": 14035167
+  },
+  {
+   "ticker": "ABDX",
+   "name": "Abingdon Health",
+   "market_cap": 38068476
+  },
+  {
+   "ticker": "DXRX",
+   "name": "Diaceutics",
+   "market_cap": 141250064
+  },
+  {
+   "ticker": "GDR",
+   "name": "genedrive",
+   "market_cap": 15301652
+  },
+  {
+   "ticker": "IXI",
+   "name": "IXICO",
+   "market_cap": 36130756
+  },
+  {
+   "ticker": "KMK",
+   "name": "Kromek",
+   "market_cap": 45215692
+  },
+  {
+   "ticker": "NCYT",
+   "name": "Novacyt",
+   "market_cap": 25364926
+  },
+  {
+   "ticker": "PRTC",
+   "name": "PureTech Health",
+   "market_cap": 312382560
+  },
+  {
+   "ticker": "NIOX",
+   "name": "NIOX Group",
+   "market_cap": 242353312
+  },
+  {
+   "ticker": "TSTL",
+   "name": "Tristel",
+   "market_cap": 180275584
+  },
+  {
+   "ticker": "PYC",
+   "name": "Physiomics",
+   "market_cap": 1915555
+  },
+  {
+   "ticker": "VAL",
+   "name": "ValiRx",
+   "market_cap": 1584361
+  },
+  {
+   "ticker": "OPTI",
+   "name": "OptiBiotix Health",
+   "market_cap": 4596863
+  },
+  {
+   "ticker": "VRCI",
+   "name": "Verici Dx",
+   "market_cap": 10659698
+  },
+  {
+   "ticker": "OBD",
+   "name": "Oxford BioDynamics",
+   "market_cap": 14112956
+  },
+  {
+   "ticker": "CRTX",
+   "name": "CRISM Therapeutics",
+   "market_cap": 4978593
+  },
+  {
+   "ticker": "NFX",
+   "name": "Nuformix",
+   "market_cap": 1826824
+  },
+  {
+   "ticker": "CIZ",
+   "name": "Cizzle Biotechnology",
+   "market_cap": 4202803
+  },
+  {
+   "ticker": "GENF",
+   "name": "Genflow Biosciences",
+   "market_cap": 6539883
+  },
+  {
+   "ticker": "FAB",
+   "name": "Fusion Antibodies",
+   "market_cap": 4130177
+  },
+  {
+   "ticker": "APTA",
+   "name": "Aptamer Group",
+   "market_cap": 11271261
+  },
+  {
+   "ticker": "SBTX",
+   "name": "SkinBioTherapeutics",
+   "market_cap": 12051343
+  },
+  {
+   "ticker": "RUA",
+   "name": "RUA Life Sciences",
+   "market_cap": 13032657
+  },
+  {
+   "ticker": "PRM",
+   "name": "Proteome Sciences",
+   "market_cap": 2972394
+  },
+  {
+   "ticker": "GENI",
+   "name": "GENinCode",
+   "market_cap": 4329986
+  },
+  {
+   "ticker": "TCF",
+   "name": "Theracryf",
+   "market_cap": 4098445
+  },
+  {
+   "ticker": "SVNS",
+   "name": "Solvonis Therapeutics",
+   "market_cap": 3949868
+  },
+  {
+   "ticker": "CLBX",
+   "name": "CelLBxHealth",
+   "market_cap": 5682013
+  },
+  {
+   "ticker": "THAT",
+   "name": "Thalia Therapeutics",
+   "market_cap": 9322534
+  },
+  {
+   "ticker": "SUN",
+   "name": "Surgical Innovations Group",
+   "market_cap": 6529713
+  },
+  {
+   "ticker": "IDHC",
+   "name": "Integrated Diagnostics Holdings",
+   "market_cap": 296476384
+  },
+  {
+   "ticker": "IBAI",
+   "name": "Imaging Biometrics",
+   "market_cap": 2590452
+  },
+  {
+   "ticker": "FDBK",
+   "name": "Feedback",
+   "market_cap": 1686869
+  },
+  {
+   "ticker": "CNSL",
+   "name": "Cambridge Nutritional Sciences",
+   "market_cap": 3093358
+  }
+ ],
+ "contract_companies": [
+  {
+   "ticker": "COST",
+   "name": "Costain",
+   "sector": "Construction",
+   "market_cap": 697688576
+  },
+  {
+   "ticker": "GFRD",
+   "name": "Galliford Try",
+   "sector": "Construction",
+   "market_cap": 712104768
+  },
+  {
+   "ticker": "RNWH",
+   "name": "Renew Holdings",
+   "sector": "Construction",
+   "market_cap": 768783808
+  },
+  {
+   "ticker": "SFR",
+   "name": "Severfield",
+   "sector": "Construction",
+   "market_cap": 152070368
+  },
+  {
+   "ticker": "BOOT",
+   "name": "Henry Boot",
+   "sector": "Construction",
+   "market_cap": 154786432
+  },
+  {
+   "ticker": "NTBR",
+   "name": "Northern Bear",
+   "sector": "Construction",
+   "market_cap": 17337948
+  },
+  {
+   "ticker": "CPI",
+   "name": "Capita",
+   "sector": "Services",
+   "market_cap": 59557216
+  },
+  {
+   "ticker": "MER",
+   "name": "Mears Group",
+   "sector": "Services",
+   "market_cap": 340693184
+  },
+  {
+   "ticker": "RST",
+   "name": "Restore",
+   "sector": "Services",
+   "market_cap": 394687456
+  },
+  {
+   "ticker": "MTEC",
+   "name": "Made Tech",
+   "sector": "Digital",
+   "market_cap": 71619824
+  },
+  {
+   "ticker": "TPX",
+   "name": "TPXimpact",
+   "sector": "Digital",
+   "market_cap": 105699104
+  },
+  {
+   "ticker": "NCC",
+   "name": "NCC Group",
+   "sector": "Digital",
+   "market_cap": 248210784
+  },
+  {
+   "ticker": "CHRT",
+   "name": "Cohort",
+   "sector": "Defence",
+   "market_cap": 524999552
+  },
+  {
+   "ticker": "AVON",
+   "name": "Avon Technologies",
+   "sector": "Defence",
+   "market_cap": 702965248
+  },
+  {
+   "ticker": "PEG",
+   "name": "Petards Group",
+   "sector": "Defence",
+   "market_cap": 5918741
+  },
+  {
+   "ticker": "TRB",
+   "name": "Tribal Group",
+   "sector": "Digital",
+   "market_cap": 218667504
+  },
+  {
+   "ticker": "NET",
+   "name": "Netcall",
+   "sector": "Digital",
+   "market_cap": 222791760
+  },
+  {
+   "ticker": "MAI",
+   "name": "Maintel",
+   "sector": "Digital",
+   "market_cap": 9833794
+  },
+  {
+   "ticker": "RCN",
+   "name": "Redcentric",
+   "sector": "Digital",
+   "market_cap": 100279840
+  },
+  {
+   "ticker": "IOM",
+   "name": "iomart",
+   "sector": "Digital",
+   "market_cap": 13631994
+  },
+  {
+   "ticker": "TRCS",
+   "name": "Tracsis",
+   "sector": "Digital",
+   "market_cap": 102944448
+  },
+  {
+   "ticker": "EBQ",
+   "name": "Ebiquity",
+   "sector": "Services",
+   "market_cap": 12853124
+  },
+  {
+   "ticker": "GATC",
+   "name": "Gattaca",
+   "sector": "Services",
+   "market_cap": 50920392
+  },
+  {
+   "ticker": "SDY",
+   "name": "Speedy Hire",
+   "sector": "Construction",
+   "market_cap": 40597984
+  },
+  {
+   "ticker": "HSP",
+   "name": "Hargreaves Services",
+   "sector": "Services",
+   "market_cap": 286365984
+  },
+  {
+   "ticker": "EAAS",
+   "name": "eEnergy Group",
+   "sector": "Services",
+   "market_cap": 2513796
+  },
+  {
+   "ticker": "GTC",
+   "name": "Getech Group",
+   "sector": "Services",
+   "market_cap": 5808229
+  },
+  {
+   "ticker": "SAG",
+   "name": "Science Group",
+   "sector": "Services",
+   "market_cap": 221470208
+  },
+  {
+   "ticker": "CNC",
+   "name": "Concurrent Technologies",
+   "sector": "Defence",
+   "market_cap": 260072080
+  },
+  {
+   "ticker": "CSC",
+   "name": "Chesterfield Special Cylinders",
+   "sector": "Defence",
+   "market_cap": 11986821
+  },
+  {
+   "ticker": "THRU",
+   "name": "Thruvision",
+   "sector": "Defence",
+   "market_cap": 6055547
+  },
+  {
+   "ticker": "KMK",
+   "name": "Kromek",
+   "sector": "Defence",
+   "market_cap": 45215692
+  }
+ ],
+ "excluded": [
+  {
+   "ticker": "HCM",
+   "name": "HUTCHMED",
+   "reason": "market value \u00a31.8bn, above the \u00a31bn limit"
   },
   {
    "ticker": "EVG",
@@ -61,440 +528,60 @@
    "reason": "no market data (may no longer be listed)"
   },
   {
-   "ticker": "HVO",
-   "name": "hVIVO",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "OXB",
-   "name": "Oxford Biomedica",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "HEMO",
-   "name": "Hemogenyx Pharmaceuticals",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "SAR",
-   "name": "Sareum",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "BVXP",
-   "name": "Bioventix",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "AGY",
-   "name": "Allergy Therapeutics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "RENX",
-   "name": "Renalytix",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "AMS",
-   "name": "Advanced Medical Solutions",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CREO",
-   "name": "Creo Medical",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "IHC",
-   "name": "Inspiration Healthcare",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "COG",
-   "name": "Cambridge Cognition",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "ABDX",
-   "name": "Abingdon Health",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "DXRX",
-   "name": "Diaceutics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "GDR",
-   "name": "genedrive",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "IXI",
-   "name": "IXICO",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "KMK",
-   "name": "Kromek",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "NCYT",
-   "name": "Novacyt",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "PRTC",
-   "name": "PureTech Health",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "NIOX",
-   "name": "NIOX Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "TSTL",
-   "name": "Tristel",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "PYC",
-   "name": "Physiomics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "VAL",
-   "name": "ValiRx",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "OPTI",
-   "name": "OptiBiotix Health",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "VRCI",
-   "name": "Verici Dx",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "OBD",
-   "name": "Oxford BioDynamics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CRTX",
-   "name": "CRISM Therapeutics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "NFX",
-   "name": "Nuformix",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CIZ",
-   "name": "Cizzle Biotechnology",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "GENF",
-   "name": "Genflow Biosciences",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "FAB",
-   "name": "Fusion Antibodies",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "APTA",
-   "name": "Aptamer Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "SBTX",
-   "name": "SkinBioTherapeutics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "RUA",
-   "name": "RUA Life Sciences",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "PRM",
-   "name": "Proteome Sciences",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "GENI",
-   "name": "GENinCode",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "TCF",
-   "name": "Theracryf",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "SVNS",
-   "name": "Solvonis Therapeutics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CLBX",
-   "name": "CelLBxHealth",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "THAT",
-   "name": "Thalia Therapeutics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "SUN",
-   "name": "Surgical Innovations Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "IDHC",
-   "name": "Integrated Diagnostics Holdings",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "IBAI",
-   "name": "Imaging Biometrics",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "FDBK",
-   "name": "Feedback",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CNSL",
-   "name": "Cambridge Nutritional Sciences",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "COST",
-   "name": "Costain",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "GFRD",
-   "name": "Galliford Try",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "RNWH",
-   "name": "Renew Holdings",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "SFR",
-   "name": "Severfield",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "BOOT",
-   "name": "Henry Boot",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "NTBR",
-   "name": "Northern Bear",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
    "ticker": "KIE",
    "name": "Kier Group",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a31.4bn, above the \u00a31bn limit"
   },
   {
    "ticker": "MGNS",
    "name": "Morgan Sindall",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a32.0bn, above the \u00a31bn limit"
   },
   {
    "ticker": "BBY",
    "name": "Balfour Beatty",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a34.4bn, above the \u00a31bn limit"
   },
   {
    "ticker": "KLR",
    "name": "Keller Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CPI",
-   "name": "Capita",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "MER",
-   "name": "Mears Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "RST",
-   "name": "Restore",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a31.9bn, above the \u00a31bn limit"
   },
   {
    "ticker": "SRP",
    "name": "Serco",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a32.8bn, above the \u00a31bn limit"
   },
   {
    "ticker": "MTO",
    "name": "Mitie",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "MTEC",
-   "name": "Made Tech",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "TPX",
-   "name": "TPXimpact",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "NCC",
-   "name": "NCC Group",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a32.7bn, above the \u00a31bn limit"
   },
   {
    "ticker": "KNOS",
    "name": "Kainos",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CHRT",
-   "name": "Cohort",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "AVON",
-   "name": "Avon Technologies",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "PEG",
-   "name": "Petards Group",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a31.3bn, above the \u00a31bn limit"
   },
   {
    "ticker": "CHG",
    "name": "Chemring",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a31.6bn, above the \u00a31bn limit"
   },
   {
    "ticker": "QQ.",
    "name": "QinetiQ",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a32.6bn, above the \u00a31bn limit"
   },
   {
    "ticker": "BAB",
    "name": "Babcock",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a35.7bn, above the \u00a31bn limit"
   },
   {
    "ticker": "BA.",
    "name": "BAE Systems",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "TRB",
-   "name": "Tribal Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "NET",
-   "name": "Netcall",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "MAI",
-   "name": "Maintel",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "RCN",
-   "name": "Redcentric",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "IOM",
-   "name": "iomart",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "TRCS",
-   "name": "Tracsis",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "EBQ",
-   "name": "Ebiquity",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "GATC",
-   "name": "Gattaca",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "SDY",
-   "name": "Speedy Hire",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "HSP",
-   "name": "Hargreaves Services",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "EAAS",
-   "name": "eEnergy Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "GTC",
-   "name": "Getech Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "SAG",
-   "name": "Science Group",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CNC",
-   "name": "Concurrent Technologies",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "CSC",
-   "name": "Chesterfield Special Cylinders",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "THRU",
-   "name": "Thruvision",
-   "reason": "no market data (may no longer be listed)"
-  },
-  {
-   "ticker": "KMK",
-   "name": "Kromek",
-   "reason": "no market data (may no longer be listed)"
+   "reason": "market value \u00a359.6bn, above the \u00a31bn limit"
   }
  ],
- "open_mismatches": 0
+ "open_mismatches": 1
 }

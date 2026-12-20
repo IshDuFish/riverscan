@@ -2286,5 +2286,22 @@
   "note": "New Therapeutic confirmatory (Phase III) trial registered",
   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-528114-35-00",
   "published": "2026-12-18"
+ },
+ {
+  "detected_at": "2026-12-20T12:20:48Z",
+  "stream": "trials",
+  "source": "ClinicalTrials.gov vs EU CTIS",
+  "ticker": "FARN",
+  "company": "Faron Pharmaceuticals",
+  "ref": "NCT05428969 / 2024-517444-64-00",
+  "title": "A Study to Assess Safety, Tolerability and Preliminary Efficacy of Bexmarilimab in Combination With Standard of Care in Patients With Hematological Malignancies",
+  "type": "mismatch",
+  "field": "status",
+  "old": "ClinicalTrials.gov: ACTIVE_NOT_RECRUITING",
+  "new": "EU CTIS: Ended",
+  "severity": "medium",
+  "note": "Registries disagree on this trial's status",
+  "url": "https://clinicaltrials.gov/study/NCT05428969",
+  "url2": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-517444-64-00"
  }
 ]
