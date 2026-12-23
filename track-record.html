@@ -158,9 +158,23 @@ document.getElementById('year').textContent = new Date().getFullYear();
       var claims = [];
       if (d.late_share_pct != null) claims.push('<div class="claim"><b>' + Math.round(d.late_share_pct) + '%</b><span>of the 20-day move came <em>after</em> the first day the record was public</span></div>');
       if (d.after_signal) claims.push('<div class="claim"><b>' + pct(d.after_signal.mean) + '</b><span>further move the expected way, on average, <em>after</em> RiverScan flagged it (' + d.after_signal.expected_pct + "% of " + d.after_signal.n + " signals)</span></div>");
-      html += (claims.length ? '<div class="claims">' + claims.join("") + "</div>" : "") +
-        '<figure class="drift-fig"><figcaption>Average share price move against the market after the record became public. Good-news and bad-news signals combined, with bad news flipped so the expected direction is always up. Based on ' + d.signals + " signals.</figcaption>" +
-        chart(pts, { ghost: ghost, ghostLabel: "If priced in on day 1", mainLabel: "What actually happened", marker: d.median_days_to_signal, markerLabel: "RiverScan signal (typical day)", label: "Average drift after signals" }) + "</figure>";
+      html += (claims.length ? '<div class="claims">' + claims.join("") + "</div>" : "");
+      var bd = d.by_direction || {};
+      var panels = [
+        ["good", "Good news", "Contract wins and trials brought forward. We expect these shares to beat the market, so the line should climb above zero."],
+        ["bad", "Bad news", "Trials stopped or delayed. We expect these shares to lag the market, so the line should fall below zero."]
+      ].map(function (g) {
+        var b = bd[g[0]];
+        if (!b || !b.curve || !b.curve.length) return '<figure class="drift-fig"><figcaption><strong>' + g[1] + ".</strong> " + g[2] + "</figcaption><p>No " + g[1].toLowerCase() + " signals with price data yet.</p></figure>";
+        var p = [{ x: 0, y: 0 }].concat(b.curve.map(function (c) { return { x: c.day, y: c.mean }; }));
+        var first = b.curve[0].mean, gh = [{ x: 0, y: 0 }];
+        for (var k = 1; k <= b.curve[b.curve.length - 1].day; k++) gh.push({ x: k, y: first });
+        var last = b.curve[b.curve.length - 1];
+        return '<figure class="drift-fig drift-' + g[0] + '"><figcaption><strong>' + g[1] + " · " + b.signals + " signals.</strong> " + g[2] + "</figcaption>" +
+          chart(p, { ghost: gh, ghostLabel: "If priced in on day 1", mainLabel: "What actually happened", marker: d.median_days_to_signal, markerLabel: "RiverScan signal (typical day)", label: g[1] + ": average move against the market after signals" }) +
+          "<p>After " + last.day + " trading days: " + pct(last.mean) + " against the market on average, with " + last.expected_pct + "% of signals moving the expected way. Fewer signals have a full 20 days of history, so the right-hand end of the line is based on " + last.n + " of them.</p></figure>";
+      });
+      html += '<p class="status-line">Average share price move against the market, from the day the record became public. Good-news and bad-news signals are shown separately; signals that could go either way are left out of these charts.</p>' + panels.join("");
     }
     var days = { "1d": "1 trading day", "5d": "5 trading days", "20d": "20 trading days" };
     var arrow = { up: "Good news: expect it to beat the market", down: "Bad news: expect it to lag the market", either: "Could go either way" };

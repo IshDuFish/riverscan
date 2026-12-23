@@ -162,6 +162,21 @@ def summarise_directional(rows):
     return out
 
 
+def by_direction(rows, label):
+    """Average raw path against the market (not flipped) for good-news or bad-news signals only.
+    Good news should rise above zero; bad news should fall below it."""
+    paths = [r["excess_path"] for r in rows if r.get("expected") == label and r.get("excess_path")]
+    if not paths:
+        return None
+    curve = []
+    for k in range(DAYS):
+        vals = [p[k] for p in paths if len(p) > k]
+        if vals:
+            curve.append({"day": k + 1, "mean": round(sum(vals) / len(vals), 2), "n": len(vals),
+                          "expected_pct": round(100 * sum(1 for v in vals if (v > 0) == (label == "up") and v != 0) / len(vals), 1)})
+    return {"signals": len(paths), "curve": curve}
+
+
 def drift(rows):
     """Average direction-adjusted path, day 1..20 after the information became public,
     plus how much of the move came late, and how much was still to come after RiverScan's signal."""
@@ -190,6 +205,7 @@ def drift(rows):
     if after:
         out["after_signal"] = {"n": len(after), "mean": round(sum(after) / len(after), 2),
                                "expected_pct": round(100 * sum(1 for x in after if x > 0) / len(after), 1)}
+    out["by_direction"] = {key: by_direction(rows, label) for key, label in (("good", "up"), ("bad", "down"))}
     lags = sorted(r["days_to_signal"] for r in rows if r.get("days_to_signal") is not None)
     if lags:
         out["median_days_to_signal"] = lags[len(lags) // 2]
@@ -231,6 +247,7 @@ def main():
                    "public_date": public.date().isoformat(), "days_to_signal": lag}
             d = EXPECTED.get(cat, 0)
             row["aligned_path"] = [round(x * d, 3) for x in excess_path] if d else None
+            row["excess_path"] = excess_path if d else None
             for n in HORIZONS:
                 row[f"stock_{n}d"] = stock.get(n)
                 row[f"index_{n}d"] = idx.get(n)
@@ -242,7 +259,7 @@ def main():
 
     df = pd.DataFrame(rows)
     if not df.empty:
-        df.drop(columns=["aligned_path"]).to_csv(DATA / "track_record_full.csv", index=False)
+        df.drop(columns=["aligned_path", "excess_path"]).to_csv(DATA / "track_record_full.csv", index=False)
 
     with5 = [r for r in rows if r.get("excess_5d") is not None]
     ready = len(with5) >= TRACK_RECORD_MIN_SIGNALS

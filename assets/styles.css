@@ -441,3 +441,7 @@ pre.code { background: var(--ink); color: #DCE6E3; border-radius: 10px; padding:
 .scan-day--found { border: 1.5px solid var(--accent-dark); background: var(--accent-dark); }
 .scan-key { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted); margin-left: 10px; }
 .scan-key .scan-day { width: 10px; height: 10px; margin-left: 6px; }
+.drift-good .drift-chart .main { stroke: #1F8A5B; }
+.drift-good .drift-chart .main-label { fill: #1F8A5B; }
+.drift-bad .drift-chart .main { stroke: #C0392B; }
+.drift-bad .drift-chart .main-label { fill: #C0392B; }
