@@ -1,0 +1,33 @@
+name: Track record refresh
+
+# Rebuilds the track record (prices.py) and the website, without sending the digest.
+# The Friday workflow still does this every week; this one is for running it by hand.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Price check
+        run: python prices.py
+      - name: Commit
+        run: |
+          git config user.name "riverscan-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Track record refresh $(date -u +%F)"
+          git push
+      - name: Publish to website
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || echo "::warning::Site rebuild request failed"

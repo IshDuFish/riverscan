@@ -120,7 +120,7 @@ BAD_STATUSES = {"TERMINATED", "WITHDRAWN", "SUSPENDED", "STOPPED", "HALTED", "TE
 # TRACK_RECORD_MIN_SIGNALS signals have a 5-day result. Before switching it on,
 # check you're allowed to publish the price data you use (Yahoo Finance's terms
 # are for personal use), and that the wording meets UK financial promotion rules.
-TRACK_RECORD_PUBLIC = False
+TRACK_RECORD_PUBLIC = True
 TRACK_RECORD_MIN_SIGNALS = 20
 TRACK_RECORD_MIN_GROUP = 5   # a category needs this many results before its average is shown
 
