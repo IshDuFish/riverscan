@@ -122,7 +122,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
     if (opts.ghost) g += '<path d="' + line(opts.ghost) + '" class="ghost"/>';
     g += '<path d="' + line(points) + '" class="main"/>';
     var shortLine = points[points.length - 1].x < 10;  // labels go to the right of a short line
-    if (opts.ghostLabel) { var gl = opts.ghost[opts.ghost.length - 1]; g += '<text x="' + (x(gl.x) + (shortLine ? 8 : -4)) + '" y="' + (y(gl.y) + (shortLine ? 4 : -8)) + '" text-anchor="' + (shortLine ? "start" : "end") + '" class="ghost-label">' + opts.ghostLabel + "</text>"; }
+    if (opts.ghostLabel && opts.ghostLabelStart) { var gs = opts.ghost[1]; g += '<text x="' + (x(gs.x) + 8) + '" y="' + (y(gs.y) + (gs.y >= 0 ? 18 : -8)) + '" text-anchor="start" class="ghost-label">' + opts.ghostLabel + "</text>"; }
+    else if (opts.ghostLabel) { var gl = opts.ghost[opts.ghost.length - 1]; g += '<text x="' + (x(gl.x) + (shortLine ? 8 : -4)) + '" y="' + (y(gl.y) + (shortLine ? 4 : -8)) + '" text-anchor="' + (shortLine ? "start" : "end") + '" class="ghost-label">' + opts.ghostLabel + "</text>"; }
     if (opts.mainLabel) {
       var ml = opts.mainLabelAt != null ? points[opts.mainLabelAt] : points[points.length - 1];
       var below = opts.mainLabelAt != null;
@@ -163,18 +164,19 @@ document.getElementById('year').textContent = new Date().getFullYear();
       html += (claims.length ? '<div class="claims">' + claims.join("") + "</div>" : "");
       var bd = d.by_direction || {};
       var panels = [
-        ["good", "Good news", "Contract wins and trials brought forward. We expect these shares to beat the market, so the line should climb above zero."],
-        ["bad", "Bad news", "Trials stopped or delayed. We expect these shares to lag the market, so the line should fall below zero."]
+        ["good", "Good news", "Contract wins and trials brought forward. We expect these shares to beat the market, so the line should climb above zero. The dashed line shows the same end result if it had all happened on day 1."],
+        ["bad", "Bad news", "Trials stopped or delayed. We expect these shares to lag the market, so the line should fall below zero. The dashed line shows the same end result if it had all happened on day 1."]
       ].map(function (g) {
         var b = bd[g[0]];
         if (b && b.curve) b = { signals: b.signals, curve: b.curve.filter(function (c) { return c.n >= 3; }) };
         if (!b || !b.curve || !b.curve.length) return '<figure class="drift-fig"><figcaption><strong>' + g[1] + ".</strong> " + g[2] + "</figcaption><p>No " + g[1].toLowerCase() + " signals with price data yet.</p></figure>";
         var p = [{ x: 0, y: 0 }].concat(b.curve.map(function (c) { return { x: c.day, y: c.mean }; }));
-        var first = b.curve[0].mean, gh = [{ x: 0, y: 0 }];
-        for (var k = 1; k <= b.curve[b.curve.length - 1].day; k++) gh.push({ x: k, y: first });
+        // Benchmark: the whole final move happens on day 1, then nothing more.
+        var end = b.curve[b.curve.length - 1].mean, gh = [{ x: 0, y: 0 }];
+        for (var k = 1; k <= b.curve[b.curve.length - 1].day; k++) gh.push({ x: k, y: end });
         var last = b.curve[b.curve.length - 1];
         return '<figure class="drift-fig drift-' + g[0] + '"><figcaption><strong>' + g[1] + " · " + b.signals + " signals.</strong> " + g[2] + "</figcaption>" +
-          chart(p, { ghost: gh, ghostLabel: "If priced in on day 1", mainLabel: "What actually happened", marker: d.median_days_to_signal, markerLabel: "RiverScan signal (typical day)", label: g[1] + ": average move against the market after signals" }) +
+          chart(p, { ghost: gh, ghostLabelStart: true, ghostLabel: "If priced in on day 1", mainLabel: "What actually happened", marker: d.median_days_to_signal, markerLabel: "RiverScan signal (typical day)", label: g[1] + ": average move against the market after signals" }) +
           "<p>After " + last.day + " trading days: " + pct(last.mean) + " against the market on average, with " + last.expected_pct + "% of signals moving the expected way." + (last.n < b.signals ? " Not every signal has this much history yet, so the right-hand end of the line is based on " + last.n + " of " + b.signals + "." : "") + (last.day < 20 ? " The line stops at day " + last.day + " because fewer than 3 signals have more history than that so far." : "") + "</p></figure>";
       });
       html += '<p class="status-line">Average share price move against the market, from the day the record became public. Good-news and bad-news signals are shown separately; signals that could go either way are left out of these charts. When several records for the same company change on the same day, they count once.</p>' + panels.join("");
