@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T21:18:46Z",
- "public": false,
- "signals_tracked": 28,
- "with_5d_result": 20,
- "with_20d_result": 5,
+ "updated": "2026-12-23T08:35:20Z",
+ "public": true,
+ "signals_tracked": 40,
+ "with_5d_result": 22,
+ "with_20d_result": 8,
  "no_price_data": [
   "BAB",
   "GFRD",
@@ -16,5 +16,395 @@
   5,
   20
  ],
- "drift": null
+ "drift": {
+  "curve": [
+   {
+    "day": 1,
+    "mean": -0.76,
+    "n": 28
+   },
+   {
+    "day": 2,
+    "mean": -1.06,
+    "n": 21
+   },
+   {
+    "day": 3,
+    "mean": -1.41,
+    "n": 21
+   },
+   {
+    "day": 4,
+    "mean": -2.21,
+    "n": 18
+   },
+   {
+    "day": 5,
+    "mean": -1.89,
+    "n": 18
+   },
+   {
+    "day": 6,
+    "mean": -1.74,
+    "n": 17
+   },
+   {
+    "day": 7,
+    "mean": -1.96,
+    "n": 17
+   },
+   {
+    "day": 8,
+    "mean": -1.93,
+    "n": 17
+   },
+   {
+    "day": 9,
+    "mean": -2.17,
+    "n": 17
+   },
+   {
+    "day": 10,
+    "mean": -3.95,
+    "n": 16
+   },
+   {
+    "day": 11,
+    "mean": -2.76,
+    "n": 15
+   },
+   {
+    "day": 12,
+    "mean": -3.37,
+    "n": 15
+   },
+   {
+    "day": 13,
+    "mean": -2.63,
+    "n": 15
+   },
+   {
+    "day": 14,
+    "mean": -1.5,
+    "n": 15
+   },
+   {
+    "day": 15,
+    "mean": -0.84,
+    "n": 15
+   },
+   {
+    "day": 16,
+    "mean": -0.48,
+    "n": 12
+   },
+   {
+    "day": 17,
+    "mean": 0.25,
+    "n": 11
+   },
+   {
+    "day": 18,
+    "mean": 0.38,
+    "n": 11
+   },
+   {
+    "day": 19,
+    "mean": 0.9,
+    "n": 10
+   },
+   {
+    "day": 20,
+    "mean": 2.27,
+    "n": 8
+   }
+  ],
+  "signals": 28,
+  "full_20d": 8,
+  "day1_mean": -0.75,
+  "day20_mean": 2.27,
+  "late_share_pct": 133.1,
+  "after_signal": {
+   "n": 8,
+   "mean": 4.32,
+   "expected_pct": 75.0
+  },
+  "median_days_to_signal": 0
+ },
+ "overall": {
+  "1d": {
+   "n": 28,
+   "expected_pct": 46.4,
+   "mean_aligned": -0.76
+  },
+  "5d": {
+   "n": 18,
+   "expected_pct": 38.9,
+   "mean_aligned": -1.89
+  },
+  "20d": {
+   "n": 8,
+   "expected_pct": 62.5,
+   "mean_aligned": 2.27
+  }
+ },
+ "categories": [
+  {
+   "category": "Contract award",
+   "stream": "contracts",
+   "expected": "up",
+   "signals": 12,
+   "1d": {
+    "n": 12,
+    "mean_excess": -1.03,
+    "median_excess": -0.57,
+    "beat_market_pct": 41.7,
+    "expected_pct": 41.7,
+    "mean_aligned": -1.03,
+    "n_directional": 12
+   },
+   "5d": {
+    "n": 11,
+    "mean_excess": -0.98,
+    "median_excess": -1.54,
+    "beat_market_pct": 36.4,
+    "expected_pct": 36.4,
+    "mean_aligned": -0.98,
+    "n_directional": 11
+   },
+   "20d": {
+    "n": 6,
+    "mean_excess": 1.76,
+    "median_excess": 2.64,
+    "beat_market_pct": 66.7,
+    "expected_pct": 66.7,
+    "mean_aligned": 1.76,
+    "n_directional": 6
+   }
+  }
+ ],
+ "signals": {
+  "2026-11-26T19:10:56Z|BAB|110351-2026|||contract_award": {
+   "excess_1d": -4.0,
+   "excess_5d": 0.95,
+   "excess_20d": 10.21,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T19:10:56Z|SRP|108764-2026|||contract_award": {
+   "excess_1d": -0.29,
+   "excess_5d": -1.84,
+   "excess_20d": 2.89,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T19:10:56Z|COST|110317-2026|||contract_award": {
+   "excess_1d": -3.61,
+   "excess_5d": -8.22,
+   "excess_20d": 2.39,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T19:10:56Z|FARN|NCT05428969 / 2024-517444-64-00||status|mismatch": {
+   "excess_1d": -1.98,
+   "excess_5d": -4.92,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-11-26T19:10:56Z|GFRD|19fa88cb-4f8e-404a-8599-6342e237af93-922107|||contract_award": {
+   "excess_1d": 1.05,
+   "excess_5d": -3.42,
+   "excess_20d": 4.18,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T19:10:56Z|MGNS|b6e8ead3-3cb9-420a-9d5a-e850f4ce4da5-922397|||contract_award": {
+   "excess_1d": 0.01,
+   "excess_5d": -1.54,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T19:10:56Z|MTO|110963-2026|||contract_award": {
+   "excess_1d": 0.02,
+   "excess_5d": -1.64,
+   "excess_20d": -0.61,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T19:10:56Z|MTO|110626-2026|||contract_award": {
+   "excess_1d": -1.33,
+   "excess_5d": -3.31,
+   "excess_20d": -0.64,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T19:10:56Z|SRP|110969-2026|||contract_award": {
+   "excess_1d": 1.72,
+   "excess_5d": 0.49,
+   "excess_20d": 8.22,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T20:22:55Z|CHRT|112028-2026|||contract_award": {
+   "excess_1d": 2.27,
+   "excess_5d": 2.75,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-26T21:37:44Z|TRCS|111877-2026|||contract_award": {
+   "excess_1d": 0.45,
+   "excess_5d": -6.37,
+   "excess_20d": -8.49,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-11-27T16:42:36Z|GTC|112743-2026|||contract_award": {
+   "excess_1d": -0.85,
+   "excess_5d": -1.5,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-02T02:35:59Z|CPI|113572-2026|||contract_award": {
+   "excess_1d": -4.25,
+   "excess_5d": -21.28,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-03T07:25:53Z|OXB|NCT01678872|NCT01678872|status|change": {
+   "excess_1d": -2.1,
+   "excess_5d": -6.25,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-03T07:25:53Z|OXB|NCT01678872|NCT01678872|primary_completion|change": {
+   "excess_1d": -2.1,
+   "excess_5d": -6.25,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-03T07:25:53Z|OXB|NCT01678872|NCT01678872|completion|change": {
+   "excess_1d": -2.1,
+   "excess_5d": -6.25,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-09T21:03:13Z|CPI|116515-2026|||contract_award": {
+   "excess_1d": -5.3,
+   "excess_5d": 11.17,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-10T22:48:40Z|RST|117209-2026|||contract_award": {
+   "excess_1d": -0.91,
+   "excess_5d": 5.32,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-11T23:34:09Z|AGY|2023-508520-36-00||status|change": {
+   "excess_1d": -1.48,
+   "excess_5d": -7.86,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-11T23:34:09Z|AGY|2023-508520-36-00||end_date|change": {
+   "excess_1d": -1.48,
+   "excess_5d": -7.86,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-15T01:49:00Z|FARN|NCT05428969 / 2024-517444-64-00||status|mismatch": {
+   "excess_1d": 0.72,
+   "excess_5d": 17.35,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-16T17:15:52Z|COST|119153-2026|||contract_award": {
+   "excess_1d": 1.13,
+   "excess_5d": 0.6,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-18T12:49:30Z|MTEC|120185-2026|||contract_award": {
+   "excess_1d": -1.84,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE All-Share"
+  },
+  "2026-12-18T14:27:11Z|CREO|NCT06869122|NCT06869122|primary_completion|change": {
+   "excess_1d": -0.36,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-18T14:27:11Z|CREO|NCT06869122|NCT06869122|completion|change": {
+   "excess_1d": -0.36,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-19T12:12:36Z|SCLP|2026-528114-35-00|||new_trial": {
+   "excess_1d": -0.36,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-20T12:20:48Z|FARN|NCT05428969 / 2024-517444-64-00||status|mismatch": {
+   "excess_1d": -0.6,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT06816433|NCT06816433|status|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT05948553|NCT05948553|status|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT05948579|NCT05948579|status|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT06816433|NCT06816433|enrollment|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT06816433|NCT06816433|primary_completion|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT06816433|NCT06816433|completion|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT05948553|NCT05948553|enrollment|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT05948553|NCT05948553|primary_completion|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT05948553|NCT05948553|completion|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  },
+  "2026-12-22T14:04:17Z|COG|NCT05948579|NCT05948579|enrollment|change": {
+   "excess_1d": -4.06,
+   "excess_5d": null,
+   "excess_20d": null,
+   "benchmark": "FTSE AIM All-Share"
+  }
+ }
 }
