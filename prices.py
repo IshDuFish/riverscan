@@ -261,12 +261,22 @@ def main():
     if not df.empty:
         df.drop(columns=["aligned_path", "excess_path"]).to_csv(DATA / "track_record_full.csv", index=False)
 
+    # Several records for the same company can change on the same day (e.g. three trials updated at once).
+    # They're one piece of news for the share price, so count them once in the averages.
+    all_rows, seen, rows = rows, set(), []
+    for r in all_rows:
+        key = (r["ticker"], r["public_date"], r["expected"])
+        if key not in seen:
+            seen.add(key)
+            rows.append(r)
+
     with5 = [r for r in rows if r.get("excess_5d") is not None]
     ready = len(with5) >= TRACK_RECORD_MIN_SIGNALS
     report = {
         "updated": now,
         "public": bool(TRACK_RECORD_PUBLIC and ready),
-        "signals_tracked": len(rows),
+        "signals_tracked": len(all_rows),
+        "events": len(rows),
         "with_5d_result": len(with5),
         "with_20d_result": sum(1 for r in rows if r.get("excess_20d") is not None),
         "no_price_data": sorted({r["ticker"] for r in rows if not r["price_data"]}),
@@ -286,7 +296,7 @@ def main():
             if sum(1 for r in rs if r.get("excess_5d") is not None) >= TRACK_RECORD_MIN_GROUP
         ]
         report["signals"] = {r["id"]: {f"excess_{n}d": r[f"excess_{n}d"] for n in HORIZONS} | {"benchmark": r["benchmark"]}
-                             for r in rows if r.get("excess_1d") is not None}
+                             for r in all_rows if r.get("excess_1d") is not None}
     (DATA / "track_record.json").write_text(json.dumps(report, indent=1))
     print(json.dumps({k: v for k, v in report.items() if k not in ("signals", "categories")}, indent=1))
     if report.get("categories"):

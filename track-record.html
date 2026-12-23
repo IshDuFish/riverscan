@@ -177,7 +177,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
           chart(p, { ghost: gh, ghostLabel: "If priced in on day 1", mainLabel: "What actually happened", marker: d.median_days_to_signal, markerLabel: "RiverScan signal (typical day)", label: g[1] + ": average move against the market after signals" }) +
           "<p>After " + last.day + " trading days: " + pct(last.mean) + " against the market on average, with " + last.expected_pct + "% of signals moving the expected way." + (last.n < b.signals ? " Not every signal has this much history yet, so the right-hand end of the line is based on " + last.n + " of " + b.signals + "." : "") + (last.day < 20 ? " The line stops at day " + last.day + " because fewer than 3 signals have more history than that so far." : "") + "</p></figure>";
       });
-      html += '<p class="status-line">Average share price move against the market, from the day the record became public. Good-news and bad-news signals are shown separately; signals that could go either way are left out of these charts.</p>' + panels.join("");
+      html += '<p class="status-line">Average share price move against the market, from the day the record became public. Good-news and bad-news signals are shown separately; signals that could go either way are left out of these charts. When several records for the same company change on the same day, they count once.</p>' + panels.join("");
     }
     var days = { "1d": "1 trading day", "5d": "5 trading days", "20d": "20 trading days" };
     var arrow = { up: "Good news: expect it to beat the market", down: "Bad news: expect it to lag the market", either: "Could go either way" };
