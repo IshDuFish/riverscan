@@ -180,7 +180,7 @@ def drift(rows):
         m20 = sum(p[DAYS - 1] for p in full) / len(full)
         out["day1_mean"], out["day20_mean"] = round(m1, 2), round(m20, 2)
         if m20 > 0:
-            out["late_share_pct"] = round(max(0.0, (m20 - m1) / m20) * 100, 1)  # share of the 20-day move after day 1
+            out["late_share_pct"] = round(min(100.0, max(0.0, (m20 - m1) / m20 * 100)), 1)  # share of the 20-day move after day 1
     after = []
     for r in rows:
         p, lag = r.get("aligned_path"), r.get("days_to_signal")
