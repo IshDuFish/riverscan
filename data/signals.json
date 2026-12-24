@@ -2757,5 +2757,29 @@
   "severity": "low",
   "note": "Awarded \u00a312.9m contract by Transport for Greater Manchester (about 0.4% of annual revenue per year)",
   "url": "https://www.find-tender.service.gov.uk/Notice/121477-2026"
+ },
+ {
+  "detected_at": "2026-12-24T13:55:44Z",
+  "stream": "contracts",
+  "source": "Find a Tender",
+  "ticker": "HSP",
+  "company": "Hargreaves Services",
+  "sector": "Services",
+  "ref": "122316-2026",
+  "title": "Lot 3. Fuel Provision",
+  "type": "contract_award",
+  "field": null,
+  "old": null,
+  "new": 144966,
+  "currency": "GBP",
+  "framework": true,
+  "buyer": "YORKSHIRE WATER SERVICES LIMITED",
+  "supplier": "HARGREAVES SERVICES PLC",
+  "years": 2.0,
+  "share_of_revenue": 0.0001,
+  "published": "2026-12-24",
+  "severity": "low",
+  "note": "Named on \u00a3145k framework by YORKSHIRE WATER SERVICES LIMITED (under 0.1% of annual revenue per year)",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122316-2026"
  }
 ]
