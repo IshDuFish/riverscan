@@ -2781,5 +2781,29 @@
   "severity": "low",
   "note": "Named on \u00a3145k framework by YORKSHIRE WATER SERVICES LIMITED (under 0.1% of annual revenue per year)",
   "url": "https://www.find-tender.service.gov.uk/Notice/122316-2026"
+ },
+ {
+  "detected_at": "2026-12-24T15:08:14Z",
+  "stream": "contracts",
+  "source": "Find a Tender",
+  "ticker": "MTEC",
+  "company": "Made Tech",
+  "sector": "Digital",
+  "ref": "122401-2026",
+  "title": "Provision of Engineering Capability Services",
+  "type": "contract_award",
+  "field": null,
+  "old": null,
+  "new": 83200000.0,
+  "currency": "GBP",
+  "framework": true,
+  "buyer": "Driver and Vehicle Licensing Agency",
+  "supplier": "MADE TECH LIMITED",
+  "years": 3.0,
+  "share_of_revenue": 0.2363,
+  "published": "2026-12-24",
+  "severity": "medium",
+  "note": "Named on \u00a383.2m framework by Driver and Vehicle Licensing Agency (about 23.6% of annual revenue per year)",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122401-2026"
  }
 ]
