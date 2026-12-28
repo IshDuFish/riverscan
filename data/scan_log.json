@@ -494,5 +494,13 @@
   "contract_notices_checked": 8,
   "new_signals": 4,
   "notable_signals": 4
+ },
+ {
+  "time": "2026-12-28T18:13:52Z",
+  "trials_checked": 187,
+  "companies": 84,
+  "contract_notices_checked": 7,
+  "new_signals": 0,
+  "notable_signals": 0
  }
 ]
