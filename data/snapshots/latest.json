@@ -34,10 +34,10 @@
    "TRB",
    "TRCS"
   ],
-  "last_run": "2026-12-27T15:17:36",
+  "last_run": "2026-12-28T17:11:06",
   "last_scanned": {
    "Contracts Finder": 0,
-   "Find a Tender": 0
+   "Find a Tender": 8
   },
   "seen": {
    "ocds-b5fd17-02ab3ede-3735-4f6d-a280-5b5eea766387|NCC": "2026-12-07",
@@ -1204,13 +1204,13 @@
     "xrefs": []
    },
    "NCT05422612": {
-    "completion": "2029-07",
-    "enrollment": 800,
+    "completion": "2026-06-24",
+    "enrollment": 3,
     "has_results": false,
-    "last_update": "2026-06-30",
+    "last_update": "2026-12-28",
     "nct_id": "NCT05422612",
     "phase": "PHASE2",
-    "primary_completion": "2028-07",
+    "primary_completion": "2026-06-24",
     "sponsors": [
      "Global Coalition for Adaptive Research",
      "U.S. Army Medical Research and Development Command",
@@ -1220,10 +1220,10 @@
      "Cambridge Cognition Ltd",
      "Citeline"
     ],
-    "status": "SUSPENDED",
+    "status": "TERMINATED",
     "title": "Department of Defense PTSD Adaptive Platform Trial - Master Protocol",
     "url": "https://clinicaltrials.gov/study/NCT05422612",
-    "why_stopped": "The trial has been temporarily suspended due to administrative issues",
+    "why_stopped": "Business decision",
     "xrefs": []
    },
    "NCT05753605": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:50:00Z",
+ "updated": "2026-12-28T16:43:31Z",
  "trials": {
   "ClinicalTrials.gov": 170,
   "ISRCTN": 12,
@@ -79,7 +79,7 @@
   {
    "ticker": "POLB",
    "name": "Poolbeg Pharma",
-   "market_cap": 34049296
+   "market_cap": 31447632
   },
   {
    "ticker": "FUM",
@@ -284,7 +284,7 @@
   {
    "ticker": "SVNS",
    "name": "Solvonis Therapeutics",
-   "market_cap": 3062881
+   "market_cap": 3554881
   },
   {
    "ticker": "CLBX",
