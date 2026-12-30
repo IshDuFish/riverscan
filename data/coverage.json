@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:58:36Z",
+ "updated": "2026-12-30T14:22:25Z",
  "trials": {
   "ClinicalTrials.gov": 170,
   "ISRCTN": 12,
@@ -64,42 +64,42 @@
   {
    "ticker": "SCLP",
    "name": "Scancell",
-   "market_cap": 116334896
+   "market_cap": 118424176
   },
   {
    "ticker": "FARN",
    "name": "Faron Pharmaceuticals",
-   "market_cap": 53763548
+   "market_cap": 52749144
   },
   {
    "ticker": "AVCT",
    "name": "Avacta",
-   "market_cap": 262579920
+   "market_cap": 262010976
   },
   {
    "ticker": "POLB",
    "name": "Poolbeg Pharma",
-   "market_cap": 32064358
+   "market_cap": 31024568
   },
   {
    "ticker": "FUM",
    "name": "Futura Medical",
-   "market_cap": 2964655
+   "market_cap": 2846069
   },
   {
    "ticker": "AREC",
    "name": "Arecor Therapeutics",
-   "market_cap": 33975540
+   "market_cap": 31257498
   },
   {
    "ticker": "IMM",
    "name": "ImmuPharma",
-   "market_cap": 8991618
+   "market_cap": 8441366
   },
   {
    "ticker": "STX",
    "name": "Shield Therapeutics",
-   "market_cap": 30077842
+   "market_cap": 29863000
   },
   {
    "ticker": "HVO",
@@ -109,22 +109,22 @@
   {
    "ticker": "OXB",
    "name": "Oxford Biomedica",
-   "market_cap": 618516160
+   "market_cap": 625947392
   },
   {
    "ticker": "HEMO",
    "name": "Hemogenyx Pharmaceuticals",
-   "market_cap": 38897872
+   "market_cap": 37242436
   },
   {
    "ticker": "SAR",
    "name": "Sareum",
-   "market_cap": 22410444
+   "market_cap": 22934666
   },
   {
    "ticker": "BVXP",
    "name": "Bioventix",
-   "market_cap": 99272336
+   "market_cap": 104497200
   },
   {
    "ticker": "AGY",
@@ -134,7 +134,7 @@
   {
    "ticker": "RENX",
    "name": "Renalytix",
-   "market_cap": 34193424
+   "market_cap": 35715368
   },
   {
    "ticker": "AMS",
@@ -144,12 +144,12 @@
   {
    "ticker": "CREO",
    "name": "Creo Medical",
-   "market_cap": 49405400
+   "market_cap": 48956256
   },
   {
    "ticker": "IHC",
    "name": "Inspiration Healthcare",
-   "market_cap": 14346140
+   "market_cap": 14704794
   },
   {
    "ticker": "COG",
@@ -164,42 +164,42 @@
   {
    "ticker": "DXRX",
    "name": "Diaceutics",
-   "market_cap": 147206384
+   "market_cap": 148908192
   },
   {
    "ticker": "GDR",
    "name": "genedrive",
-   "market_cap": 17001836
+   "market_cap": 17358876
   },
   {
    "ticker": "IXI",
    "name": "IXICO",
-   "market_cap": 36382760
+   "market_cap": 40595964
   },
   {
    "ticker": "KMK",
    "name": "Kromek",
-   "market_cap": 47640304
+   "market_cap": 46526296
   },
   {
    "ticker": "NCYT",
    "name": "Novacyt",
-   "market_cap": 24640212
+   "market_cap": 24037254
   },
   {
    "ticker": "PRTC",
    "name": "PureTech Health",
-   "market_cap": 311401760
+   "market_cap": 306497792
   },
   {
    "ticker": "NIOX",
    "name": "NIOX Group",
-   "market_cap": 235058816
+   "market_cap": 231005680
   },
   {
    "ticker": "TSTL",
    "name": "Tristel",
-   "market_cap": 177391184
+   "market_cap": 174554848
   },
   {
    "ticker": "PYC",
@@ -209,27 +209,27 @@
   {
    "ticker": "VAL",
    "name": "ValiRx",
-   "market_cap": 1465534
+   "market_cap": 1676782
   },
   {
    "ticker": "OPTI",
    "name": "OptiBiotix Health",
-   "market_cap": 4545213
+   "market_cap": 4751814
   },
   {
    "ticker": "VRCI",
    "name": "Verici Dx",
-   "market_cap": 13324623
+   "market_cap": 13591116
   },
   {
    "ticker": "OBD",
    "name": "Oxford BioDynamics",
-   "market_cap": 12741984
+   "market_cap": 12783651
   },
   {
    "ticker": "CRTX",
    "name": "CRISM Therapeutics",
-   "market_cap": 5452555
+   "market_cap": 5400777
   },
   {
    "ticker": "NFX",
@@ -239,52 +239,52 @@
   {
    "ticker": "CIZ",
    "name": "Cizzle Biotechnology",
-   "market_cap": 4274851
+   "market_cap": 3996265
   },
   {
    "ticker": "GENF",
    "name": "Genflow Biosciences",
-   "market_cap": 7044048
+   "market_cap": 7134418
   },
   {
    "ticker": "FAB",
    "name": "Fusion Antibodies",
-   "market_cap": 4380491
+   "market_cap": 3742190
   },
   {
    "ticker": "APTA",
    "name": "Aptamer Group",
-   "market_cap": 13784927
+   "market_cap": 13059057
   },
   {
    "ticker": "SBTX",
    "name": "SkinBioTherapeutics",
-   "market_cap": 11921759
+   "market_cap": 11338629
   },
   {
    "ticker": "RUA",
    "name": "RUA Life Sciences",
-   "market_cap": 11791452
+   "market_cap": 11915572
   },
   {
    "ticker": "PRM",
    "name": "Proteome Sciences",
-   "market_cap": 3261741
+   "market_cap": 3156524
   },
   {
    "ticker": "GENI",
    "name": "GENinCode",
-   "market_cap": 3765205
+   "market_cap": 4119135
   },
   {
    "ticker": "TCF",
    "name": "Theracryf",
-   "market_cap": 3830680
+   "market_cap": 4153091
   },
   {
    "ticker": "SVNS",
    "name": "Solvonis Therapeutics",
-   "market_cap": 3062881
+   "market_cap": 3949868
   },
   {
    "ticker": "CLBX",
@@ -294,32 +294,32 @@
   {
    "ticker": "THAT",
    "name": "Thalia Therapeutics",
-   "market_cap": 9295900
+   "market_cap": 9766465
   },
   {
    "ticker": "SUN",
    "name": "Surgical Innovations Group",
-   "market_cap": 7882297
+   "market_cap": 7928937
   },
   {
    "ticker": "IDHC",
    "name": "Integrated Diagnostics Holdings",
-   "market_cap": 305312576
+   "market_cap": 298801696
   },
   {
    "ticker": "IBAI",
    "name": "Imaging Biometrics",
-   "market_cap": 2861833
+   "market_cap": 2960517
   },
   {
    "ticker": "FDBK",
    "name": "Feedback",
-   "market_cap": 1686869
+   "market_cap": 613406
   },
   {
    "ticker": "CNSL",
    "name": "Cambridge Nutritional Sciences",
-   "market_cap": 2908233
+   "market_cap": 2926793
   }
  ],
  "contract_companies": [
@@ -327,91 +327,91 @@
    "ticker": "COST",
    "name": "Costain",
    "sector": "Construction",
-   "market_cap": 706903296
+   "market_cap": 710852544
   },
   {
    "ticker": "GFRD",
    "name": "Galliford Try",
    "sector": "Construction",
-   "market_cap": 723842752
+   "market_cap": 722864640
   },
   {
    "ticker": "RNWH",
    "name": "Renew Holdings",
    "sector": "Construction",
-   "market_cap": 776701312
+   "market_cap": 774090112
   },
   {
    "ticker": "SFR",
    "name": "Severfield",
    "sector": "Construction",
-   "market_cap": 162109968
+   "market_cap": 161814688
   },
   {
    "ticker": "BOOT",
    "name": "Henry Boot",
    "sector": "Construction",
-   "market_cap": 157478368
+   "market_cap": 160789456
   },
   {
    "ticker": "NTBR",
    "name": "Northern Bear",
    "sector": "Construction",
-   "market_cap": 17062742
+   "market_cap": 10149775
   },
   {
    "ticker": "CPI",
    "name": "Capita",
    "sector": "Services",
-   "market_cap": 57129436
+   "market_cap": 56945796
   },
   {
    "ticker": "MER",
    "name": "Mears Group",
    "sector": "Services",
-   "market_cap": 345354880
+   "market_cap": 349628128
   },
   {
    "ticker": "RST",
    "name": "Restore",
    "sector": "Services",
-   "market_cap": 402261120
+   "market_cap": 398081760
   },
   {
    "ticker": "MTEC",
    "name": "Made Tech",
    "sector": "Digital",
-   "market_cap": 77466344
+   "market_cap": 76662448
   },
   {
    "ticker": "TPX",
    "name": "TPXimpact",
    "sector": "Digital",
-   "market_cap": 117391480
+   "market_cap": 120665352
   },
   {
    "ticker": "NCC",
    "name": "NCC Group",
    "sector": "Digital",
-   "market_cap": 270693632
+   "market_cap": 270393824
   },
   {
    "ticker": "CHRT",
    "name": "Cohort",
    "sector": "Defence",
-   "market_cap": 549955520
+   "market_cap": 542561152
   },
   {
    "ticker": "AVON",
    "name": "Avon Technologies",
    "sector": "Defence",
-   "market_cap": 720041344
+   "market_cap": 709367424
   },
   {
    "ticker": "PEG",
    "name": "Petards Group",
    "sector": "Defence",
-   "market_cap": 5463453
+   "market_cap": 6070503
   },
   {
    "ticker": "TRB",
@@ -423,13 +423,13 @@
    "ticker": "NET",
    "name": "Netcall",
    "sector": "Digital",
-   "market_cap": 241250896
+   "market_cap": 239929584
   },
   {
    "ticker": "MAI",
    "name": "Maintel",
    "sector": "Digital",
-   "market_cap": 8934704
+   "market_cap": 8897242
   },
   {
    "ticker": "RCN",
@@ -441,86 +441,86 @@
    "ticker": "IOM",
    "name": "iomart",
    "sector": "Digital",
-   "market_cap": 12495994
+   "market_cap": 12325595
   },
   {
    "ticker": "TRCS",
    "name": "Tracsis",
    "sector": "Digital",
-   "market_cap": 103384992
+   "market_cap": 104580200
   },
   {
    "ticker": "EBQ",
    "name": "Ebiquity",
    "sector": "Services",
-   "market_cap": 12853124
+   "market_cap": 13165768
   },
   {
    "ticker": "GATC",
    "name": "Gattaca",
    "sector": "Services",
-   "market_cap": 56902004
+   "market_cap": 56211820
   },
   {
    "ticker": "SDY",
    "name": "Speedy Hire",
    "sector": "Construction",
-   "market_cap": 36907260
+   "market_cap": 38475816
   },
   {
    "ticker": "HSP",
    "name": "Hargreaves Services",
    "sector": "Services",
-   "market_cap": 282662976
+   "market_cap": 282484000
   },
   {
    "ticker": "EAAS",
    "name": "eEnergy Group",
    "sector": "Services",
-   "market_cap": 3010271
+   "market_cap": 2985133
   },
   {
    "ticker": "GTC",
    "name": "Getech Group",
    "sector": "Services",
-   "market_cap": 6878166
+   "market_cap": 6969875
   },
   {
    "ticker": "SAG",
    "name": "Science Group",
    "sector": "Services",
-   "market_cap": 220582976
+   "market_cap": 221751584
   },
   {
    "ticker": "CNC",
    "name": "Concurrent Technologies",
    "sector": "Defence",
-   "market_cap": 280469888
+   "market_cap": 276798272
   },
   {
    "ticker": "CSC",
    "name": "Chesterfield Special Cylinders",
    "sector": "Defence",
-   "market_cap": 12373492
+   "market_cap": 12199877
   },
   {
    "ticker": "THRU",
    "name": "Thruvision",
    "sector": "Defence",
-   "market_cap": 6190114
+   "market_cap": 5696699
   },
   {
    "ticker": "KMK",
    "name": "Kromek",
    "sector": "Defence",
-   "market_cap": 47640304
+   "market_cap": 46526296
   }
  ],
  "excluded": [
   {
    "ticker": "HCM",
    "name": "HUTCHMED",
-   "reason": "market value \u00a31.9bn, above the \u00a31bn limit"
+   "reason": "market value \u00a31.8bn, above the \u00a31bn limit"
   },
   {
    "ticker": "EVG",
@@ -575,12 +575,12 @@
   {
    "ticker": "BAB",
    "name": "Babcock",
-   "reason": "market value \u00a36.1bn, above the \u00a31bn limit"
+   "reason": "market value \u00a36.0bn, above the \u00a31bn limit"
   },
   {
    "ticker": "BA.",
    "name": "BAE Systems",
-   "reason": "market value \u00a363.2bn, above the \u00a31bn limit"
+   "reason": "market value \u00a363.1bn, above the \u00a31bn limit"
   }
  ],
  "open_mismatches": 1

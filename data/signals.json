@@ -2881,5 +2881,29 @@
   "published": "2026-12-28",
   "nct_id": "NCT05422612",
   "trial": "Department of Defense PTSD Adaptive Platform Trial - Master Protocol"
+ },
+ {
+  "detected_at": "2026-12-30T14:22:25Z",
+  "stream": "contracts",
+  "source": "Find a Tender",
+  "ticker": "NCC",
+  "company": "NCC Group",
+  "sector": "Digital",
+  "ref": "122625-2026",
+  "title": "Operational Technology Cyber Audit",
+  "type": "contract_award",
+  "field": null,
+  "old": null,
+  "new": 55500,
+  "currency": "GBP",
+  "framework": false,
+  "buyer": "Mining Remediation Authority",
+  "supplier": "NCC Group Security Services Limited",
+  "years": 1.0,
+  "share_of_revenue": 0.0002,
+  "published": "2026-12-30",
+  "severity": "low",
+  "note": "Awarded \u00a355.5k contract by Mining Remediation Authority (under 0.1% of annual revenue)",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122625-2026"
  }
 ]
